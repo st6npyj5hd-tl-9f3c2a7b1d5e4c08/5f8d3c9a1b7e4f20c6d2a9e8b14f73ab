@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-11-29T20:01:37+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-11-30T06:45:34+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -131,10 +131,10 @@
                                     <a href="https://www.weather.gov/wrn/wea">Wireless Emergency Alerts</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
+                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
+                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
                                 </li>
                                                             <li>
                                     <a href="https://www.weather.gov/coop/">Cooperative Observers</a>
@@ -343,36 +343,35 @@
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=39&glossary=0">39</a> 
                             
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=40&glossary=0">40</a> 
+                            
+<a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=41&glossary=0">41</a> 
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-030
-FXUS66 KSGX 291821
+496
+FXUS66 KSGX 300531
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-1021 AM PST Sun Nov 29 2026
+931 PM PST Sun Nov 29 2026
 
 .SYNOPSIS...
 
-KEY MESSAGES:
+.KEY MESSAGES...
 
-- Widespread moderate to heavy rain is expected Tuesday with
-increasing chances of urban and flash flooding. Thunderstorms are
-possible, where thunderstorms develop expect heavy rain and gusty
-winds.
+- A strong storm system accompanied by a weak to moderate strength
+  atmospheric river will bring widespread heavier rain, high
+  elevation snow, and windy conditions late Monday night into
+  Wednesday. This will bring an increased risk for considerable
+  flash flooding in areas of higher terrain.
 
-- Widespread gusty winds are expected from the coast to the deserts,
-Tuesday into Wednesday. The combination of gusty winds and saturated
-soils, especially in the coast/valleys/mountains, increases the risk
-of downed tree branches or shallow rooted trees being uprooted.
+- Mostly dry conditions expected Wednesday afternoon to Thursday
+  afternoon with temperatures near seasonal normals.
 
-- Snow levels have trended upward, with mountain snow possible above
-8000 ft Tuesday and 7000 ft late Tuesday into Wednesday morning.
-
-- Chances for light precipitation and cooler weather continue for
-the end of the week into the weekend.
+- Chances for light precipitation and cooler weather come back
+  into the forecast next Thursday evening through Saturday as
+  another weather system nears the Southern California region.
 
 &&
 
@@ -380,116 +379,129 @@ the end of the week into the weekend.
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
 
-
 ...UPDATED AVIATION DISCUSSION...
 
-The pattern will begin to shift from weak ridging to more zonal flow
-ahead of an incoming upper level low today into Monday. Highs today
-will still be 5 to 12 degrees above average, with cooler conditions
-spreading inland by Monday. From Tuesday onward high temperatures
-are expected to run 3-7 degrees below average for inland locations
-and near average along the coast. Sunday is expected to be mostly
-dry, with increasing chances of precipitation into Monday as a weak
-shortwave moves across Central California. Periods of light rain are
-possible through the day Monday, but coverage is not expected to be
-widespread. High resolution guidance continues to indicate peak
-rainfall rates of 0.20 inch/hr or less on Monday with rainfall
-totals of 0.10-0.30 inches. Potential for more moderate showers
-increases late Monday into early Tuesday ahead of a strong upper
-level closed low that will dig south and east across Southern
-California Tuesday.
+Widespread high clouds are seen to our north with low clouds
+covering some coastal areas this afternoon. A 542mb low continues to
+move closer to the Oregon coast as a weak ridge moves eastward
+over the Desert Southwest. As the low pressure system moves into
+the Pacific Northwest on Monday, increased moisture with the
+associated trough will begin to bring a greater chance for light
+showers to form over Southern California. The timing on this has
+generally not changed with intermittent light showers beginning as
+early as Sunday evening near the Orange County coast, spreading
+further south and inland toward the mountains overnight into the
+day on Monday. Overall, rainfall will be light with hourly rates
+near one quarter inch or less. The showers during this time will
+be scattered in nature, where some areas receive some rain and
+others none. Temperatures will continue to cool within 5 degrees
+of normal as cloudier skies and light showers move over SoCal.
 
-While there seems to be more variation run to run in the
-deterministic models in the track of the upper level low, the
-majority of ensemble clusters show the low passing through Southern
-California (~70%) vs Northern Baja (~30%). There remains good
-agreement amongst the GEFS, EPS, and CW3E West-WRF that 250 to 500
-kg/m/s of IVT will be pulled into Southern California Tuesday
-leading to a high-end weak to low-end moderate strength atmospheric
-river. This will bring moderate to heavy precipitation as early as
-Tuesday morning, becoming more widespread and moving northwest to
-southeast into Tuesday afternoon/evening. Additionally, increased
-instability, high precipitable water values (1+ inch), and warmer
-ocean temperatures, will contribute to a greater chance for
-thunderstorms especially near the coast. Latest guidance indicates
-localized moderate to heavy rainfall could linger west of the
-mountains overnight into early Wednesday morning. As the low moves
-to the east Tuesday night into Wednesday, showers may wrap around
-and persist in the deserts and mountains. Dry conditions should
-return by Thursday across the area.
+A robust area of low pressure will begin to enter the flow aloft
+from the west, beginning to feed in great amounts of moisture from
+the southwest and west. This will develop into a high-end weak to
+low-end moderate strength atmospheric river. Showers will become
+more widespread Monday night as the main band of moisture moves into
+the LA basin and surrounding mountains on Tuesday morning. This will
+be accompanied by bands of heavier showers and thunderstorms, which
+will move from NW to SE throughout the day. End timing still looks
+fairly consistent, with showers ending from the north to the south
+on Wednesday morning, some which may linger into southern San
+Diego County in the afternoon. We will have to watch for wrap-
+around moisture, especially for the mountain and desert areas,
+which may extend into late Wednesday morning as well.
 
-For the most part, rainfall totals have remained consistent. The
-only change has been to the western coastal slopes of the San
-Bernardino County mountains where persistent southerly flow Tuesday
-will enhance orographic lift and could result in up to 8 inches of
-rainfall over the area, with 4-6 inches of rain expected further
-east across the mountain range. Confidence remains high on seeing at
-least one inch in total for those west of the mountains, with NBM
-showing around 60-90% chance for two inches in total. Some of these
-areas may see over 3 inch rain totals in any thunderstorm or heavier
-convective showers develop. Model agreement across the High Desert
-is beginning to become more clear with around a 50% chance of seeing
-2 inches of rainfall across the populous cities. The lower deserts
-continue to be a trickier forecast, with high confidence in seeing
-at least 0.50 inch and 50-70% chance of seeing over an inch of
-rainfall through Wednesday afternoon. A moderate risk for excessive
+Models continue to indicate a more north-south orientation to the
+storm at its onset Tuesday morning into the early afternoon, which
+will bring heavier rain totals along the south-facing coastal slopes
+of the San Bernardinos. We have enhanced the rainfall totals
+forecast along this area. Confidence is increasing that
+considerable and life-threatening flooding is possible in this
+area. The Weather Prediction Center has issued a High Risk (risk
+level 4/4) for the coastal slopes of the SBD Mountains in
+coordination with our office. Rain totals for this area will
+generally be 4-8 inches, locally near 10 inches. The chance for
+thunderstorms remains elevated as this system moves through, due
+to higher than average PWATs over 1 inch, increased instability,
+and well-above normal sea surface temperatures. Hi-res model
+guidance shows this system forming various bands of heavy
+precipitation. Those who remain under one of these bands, may see
+very heavy rain over a short period of time as bands may train
+over the region. The areas that are most likely to see this are
+across Orange County, the Inland Empire and surrounding mountains.
+The main atmospheric river will continue to move through San
+Diego County during the afternoon hours. Hi-res models show a
+chance for scattered thunderstorms to progress over the area
+Thursday evening after the main part of the storm system moves
+through, so bouts of heavy rain will continue to be possible.
+
+Forecast precipitation totals have not changed very much from
+previous forecast. In coordination with our forecasters, the Weather
+Prediction Center has continued the Moderate Risk for excessive
 rainfall (risk level 3 of 4) with at least a 40% chance of flash
-flooding from the coast to the mountains. Please continue to monitor
-the weather forecast and prepare for flooding impacts, especially
-those in low-lying areas and across canyons/foothills.
+flooding from the coast to the mountains. Coastal and valley areas
+west of the mountains generally seeing 2 to 3 inches, 1 to 2
+inches in the high desert, and up to an inch in the lower deserts.
+A Flood Watch has been issued for our entire forecast area late
+Monday night until late Tuesday night. Please make sure to be
+prepared for flooded roadways, as well as rock and debris flows
+near burn areas. Always remember, "Turn Around...Don`t Drown!"
 
-Snow levels have trended up in recent model runs, decreasing the
-chances of seeing accumulating snow below 7000 ft. Snow levels will
-start out above 8000 ft Tuesday morning, potentially lowering to
-around 7000 ft Tuesday night into Wednesday morning. The GFS is
-generally trending lower in snow levels vs the ECMWF, with the best
-chances of snow near or potentially below 7000 ft on Wednesday when
-the wrap-around moisture is occurring. Details on rain and snow will
-continue to be refined in the next few days. Continue to monitor the
-forecast, especially if you live 6500-7000 ft as the forecast has
-the potential to trend warmer or cooler in the next few days.
+Models continue to indicate this being a warmer storm system as it
+comes in more from the southwest and south. Snow levels will start
+high over 9,000 feet, then fall near 7,000-7,5000 feet as the
+system passes through. Confidence remains low on snow amounts
+across elevations just below 7,000 feet, including the Big Bear
+Lake region. This area may see an inch or two on the higher end,
+or may mainly see mostly rain. It will be interesting to see how
+low the snow levels go on Wednesday morning as wrap-around
+moisture occurs as the system exits may be able to bring some
+light accumulations.
 
-In addition to moderate to heavy rain along the coast and in the
-valleys, elevated south to southwest winds can be expected Tuesday
-morning into the early afternoon hours. NBM chances for wind gusts
-exceeding 35 mph Tuesday are 60-70% along the coast and 40-60%
-further inland. Elevated winds can also be expected over the
-mountains and into the deserts. The combination of gusty winds and
-saturated soils, especially in the coast and valleys, increases the
-risk of downed tree branches or shallow rooted trees being uprooted.
-As the low moves east Wednesday along the California/Arizona border,
-offshore winds have the potential to develop. There remains a lot of
-spread in potential solutions, with the EPS showing a much stronger
-offshore pressure gradient (-9 mb) than the GEFS (-3 mb). The CW3E
-Santa Ana Wind Index generally has low chances for weak offshore
-winds, but ensemble extremes show some potential for stronger winds
-to develop.
+The enhanced mid-level jet associated with the system will also
+bring increased S/SW winds, mainly for areas near the coast and
+adjacent valleys. As the frontal boundary moves through, strong
+southerly winds are expected out ahead of it. Model guidance
+continues to be fairly consistent, showing highest winds along the
+coast as the frontal passage occurs on Tuesday morning and early
+afternoon, especially in San Diego County. RRFS/NBM models
+indicate high chances for peak gusts to exceed 40 MPH, while
+chances go down closer to 50% for 45 MPH winds to occur. ECMWF
+ensemble guidances shows San Diego Airport averaging just over 40
+MPH wind gusts as well. Elevated winds will occur from the
+valleys / mountains of San Diego County into much of Orange
+County. The enhanced jet from the upper level low will move
+closer to San Diego County, keeping west winds elevated through
+the nighttime hours. The combination of gusty winds and saturated
+soils, especially in the coast and valleys, increases the risk of
+downed tree branches or shallow rooted trees being uprooted.
 
 Most areas dry out by Wednesday afternoon, as a weak ridge forms in
 the storm`s place, bringing a brief dry period through Thursday
-afternoon with temperatures close to normal. Like yesterday, we
-continue to see model guidance showing a troughing pattern across
-the State for the latter part of next week. Long-range models show
-the potential for another (weaker) area of low pressure to near our
-area by next Friday/Saturday. This would bring the chance for more
-cooler and wetter weather, which is reflected in the latest
-forecast.
+afternoon with temperatures close to normal. Models continue to show
+another area of low pressure moving into California later on
+Thrusday through about next Saturday. The strength and depth of this
+trough is still in question, but we can expect increasing chances
+for light precipitation as we head into later next week.
 
 &&
 
 .AVIATION...
-291730Z...FEW-SCT150 and VFR through the majority of today. Winds
-generally 10 knots or less outside of mountain peaks, slopes, and
-High Desert. Low clouds develop in parts of coasts/inland valleys
-after 02Z Mon, spreading into the coastal basin after 06Z. Cigs
-initially 2000-25000 ft MSL will likely rise through the night to
-2500-5000 ft MSL. An initial wave of -SHRA will move in as early as
-06Z for non-desert sites, more likely towards 12-15Z Monday. These
-will likely continue to bring intermittent MVFR cigs and vis as they
-pass over. Waves of -SHRA continue through the day, though they will
-be most widespread in the morning and afternoon with a brief break
-possible in the evening before a second, much stronger system moves
-in late Monday.
+300530Z...Coverage will increase through the evening and into the
+overnight, with bases likely lifting to 3000-5000ft MSL. An initial
+wave of VCSH will move in as early as 06z for non-desert sites, with
+more steady -SHRA expected after 12z Mon. These will likely bring
+intermittent MVFR CIGs and VIS if they pass over any terminals.
+Waves of -SHRA continue through the day, though they will be most
+widespread in the morning and afternoon with a brief break possible
+in the evening before a second, much stronger system moves in late
+Monday into Tuesday. -SHRA will further increase in coverage and
+intensity, mainly after 06z Tuesday. There could be some +SHRA/+RA
+impacting KONT towards the end of the forecast period as the mainly
+frontal system moves through. There will also be a slight chance of
+TSRA in the vicinity and possibly onstation, mainly after 09z Tue,
+which could temporarily reduce cigs below 1000 ft MSL, and VIS below
+1SM if this occurs.
 
 &&
 
@@ -530,7 +542,18 @@ encouraged to report significant weather conditions.
 &&
 
 .SGX WATCHES/WARNINGS/ADVISORIES...
-CA...None.
+CA...Flood Watch from Tuesday morning through late Tuesday night for
+     Coachella Valley-San Diego County Coastal Areas-San Diego
+     County Deserts-San Diego County Mountains-San Diego County
+     Valleys.
+
+     Flood Watch from late Monday night through Tuesday evening for
+     Apple and Lucerne Valleys-Orange County Coastal Areas-
+     Orange County Inland Areas-Riverside County Mountains-San
+     Bernardino County Mountains-San Bernardino and Riverside
+     County Valleys-The Inland Empire-San Gorgonio Pass near
+     Banning-Santa Ana Mountains and Foothills.
+
 PZ...Gale Watch from late Monday night through Wednesday morning for
      Coastal Waters from San Mateo Point to the Mexican Border
      and out to 10 nm-Waters from San Mateo Point to the Mexican
@@ -542,8 +565,8 @@ PZ...Gale Watch from late Monday night through Wednesday morning for
 
 $$
 
-PUBLIC...CO
-AVIATION/MARINE/BEACHES...CSP
+PUBLIC...APR
+AVIATION/MARINE/BEACHES...Stewey
 
 
 </pre>
