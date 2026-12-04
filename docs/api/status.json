@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-03T06:29:10.327076Z",
+  "generated_at_utc": "2026-12-04T07:34:45.010765Z",
   "sources": [
     {
       "logical_name": "school-calendar",
@@ -19,8 +19,8 @@
       "success": true,
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "bytes_written": 28435,
-      "sha256": "906668ad3fb196d12128dc043d5e0b655ec856af107b7d722e6c0fa84bbd12a7",
+      "bytes_written": 29853,
+      "sha256": "31ad9b7cbdfc639538bb9935c264ce0d546ea20f5252116143cf20bbf111b139",
       "error": null
     },
     {
@@ -30,8 +30,8 @@
       "success": true,
       "http_status": 200,
       "content_type": "text/xml;charset=UTF-8",
-      "bytes_written": 11290,
-      "sha256": "59be3f27b40d977aefdbcf8a78b9942cc381ce8fe72bf7b92e5202df292254f0",
+      "bytes_written": 10896,
+      "sha256": "e92b42b2084c60793b6ad4fa9e1ff627044006becf5222cac968819b2d42cfc4",
       "error": null
     },
     {
