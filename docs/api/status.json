@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T20:26:19.264003Z",
+  "generated_at_utc": "2026-12-05T06:31:39.829449Z",
   "sources": [
     {
       "logical_name": "school-calendar",
@@ -19,8 +19,8 @@
       "success": true,
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "bytes_written": 29045,
-      "sha256": "2532afa0fdd4abe53f547ddb39e19aeb53c923869f864d77ad05f59adc0c5c37",
+      "bytes_written": 29416,
+      "sha256": "1fa6a2bf7b8dc4a0b5c05dc8c67a7ecd35f18121ef0d3da71bc303801cece8e1",
       "error": null
     },
     {
@@ -30,8 +30,8 @@
       "success": true,
       "http_status": 200,
       "content_type": "text/xml;charset=UTF-8",
-      "bytes_written": 10384,
-      "sha256": "de76b7cff6cf4992c9ca147ff89439fcb195e8baf3dc0508e303ad2490c592ba",
+      "bytes_written": 10788,
+      "sha256": "acaf032ba8bb2fdb988f32054137d718b1604c7fdd51f28812598be8162b91bc",
       "error": null
     },
     {
@@ -41,8 +41,8 @@
       "success": true,
       "http_status": 200,
       "content_type": "application/xml",
-      "bytes_written": 58605,
-      "sha256": "ce5a042c688d8a988f04ec8260565561ea96d44c0d6107b63afa7810c8b5c43a",
+      "bytes_written": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "error": null
     }
   ]
