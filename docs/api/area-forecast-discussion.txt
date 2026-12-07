@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-06T19:58:25+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-07T06:45:05+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -340,29 +340,30 @@
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-927
-FXUS66 KSGX 061741
+902
+FXUS66 KSGX 070530
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-941 AM PST Sun Dec 6 2026
+930 PM PST Sun Dec 6 2026
 
 .SYNOPSIS...
 
- - Elevated tides will bring periods of minor coastal flooding during
-   morning high tides through Wednesday.
+Key Points:
 
- - Clear skies continue to promote cool nighttime temperatures
-   with patchy morning frost for wind-sheltered valleys through
-   Tuesday morning.
+ - Moderate-strength Santa Ana winds expected to ramp up Monday
+   afternoon, with periods of elevated gusts through early
+   Thursday. Offshore winds bring warming and drying trend through
+   mid-week.
 
- - 25-50% chance for showers over the coastal waters and 15-25% chance
-   over coastal land areas Monday morning.
+ - Scattered showers tonight into early Monday over the waters.
 
- - Dry and warmer towards the middle of this week. Weak to
-   moderate Santa Ana winds expected Monday through Wednesday,
-   peaking on Tuesday.
+ - Elevated tides will bring periods of minor coastal flooding
+   during morning high tides through Wednesday.
+
+ - Gusty offshore winds stretching over the waters brings
+   hazardous conditions for small craft late Monday into Tuesday.
 
 &&
 
@@ -370,92 +371,113 @@ National Weather Service San Diego CA
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
 
-
 ...UPDATED AVIATION DISCUSSION...
 
-...UPDATED AVIATION/MARINE/BEACHES DISCUSSION...
+Current satellite and 500mb analysis pins a weak ridge across the
+Pacific Northwest, with relatively zonal flow aloft across our
+region. This setup is helping to maintain weak offshore flow,
+contributing to our relatively cool, clear, and quiet conditions
+experienced over the weekend. Following last week`s rainfall,
+conditions have been gradually drying out over the last several days
+(aided by the weak offshore flow setup). Despite the cool mornings
+(with near to below freezing temperatures within inland valleys and
+the high deserts), morning frost chances continue to decrease as
+morning RH trends down.
 
-Weak offshore flow and below climo upper heights have set the stage
-for another clear, cool night across the region. Transient scattered
-upper level cirrus will do little to prevent areas of frost for wind-
-sheltered inland valleys and in the High Desert. These cool nights
-will continue through Tuesday, however frost formation may be
-somewhat impeded for valleys Monday morning due to increased low-to-
-mid cloud cover from a passing weak upper low-pressure system.
+As we progress into Monday, the ridge across the Pac NW will
+break down, opening the door for a series of shortwaves to
+progress through the West. The first of which is progged to dive
+south, passing directly over the SoCal Bight and SoCal early
+Monday. A second shortwave will dive from Vancouver into Utah
+Monday afternoon. These two conflicting features will battle out
+for light precipitation chances tonight into tomorrow, with the
+second shortwave likely winning out. Given the background offshore
+gradient (-3.1 mb SAN-LAS) paired with the reinforcing effects of
+the second shortwave, slightly stronger offshore flow tonight
+will likely send the onshore/offshore convergence boundary further
+west. Despite the shortwave passing overhead and the abnormally
+warm SSTs over the Bight, shower generation will likely be limited
+to the open waters, with little to no chances of showers reaching
+land.
 
-This weak shortwave is currently diving south just off the northern
-California coastline. There is now high confidence that the center
-of this system will stay offshore as it passes by, which will keep
-most if not all of the shower activity over the waters. Not only is
-the track expected to remain offshore, but there is limited moisture
-with the system as well. The only caveat is that this is a
-relatively cold system tracking over what continues to be record
-warm ocean temperatures. This combination will generate some
-instability allowing for moderate rainfall rates and gusty winds
-where showers develop over coastal waters. A few recent runs of the
-CAMs, such as the 00z HRRR, still push these showers into coastal
-areas of San Diego County. However, chances of precipitation for
-areas further north and inland at this point are very slim to none.
+The offshore gradient is allowed to continue to strengthen Monday
+into Tuesday, and should sit around -4 to -5 mb from SAN-LAS. Given
+the proximity of the surface high in the Great Basin tracking
+through northern Utah, the resulting Santa Ana winds will maintain a
+dominantly north direction, with the strongest gusts favoring N-S
+passes like the Cajon Pass and Fremont Canyon. The peak offshore
+gradient looks to occur late Tuesday into Wednesday, but wind
+gusts will still be quite notable on Monday. Widespread gusts
+across the inland valleys are expected to reach 20-30 mph, with
+gusts 35-45 mph across mountain foothills (locally up to 55 mph in
+the vicinity of Cajon Pass). Wind gusts for Tuesday-Wednesday
+will be more widespread and about 5-10 mph stronger for the
+mountains/foothills. With this, Wind Advisories may be needed for
+the Tuesday-Wednesday timeframe. It is relatively borderline, so
+actual issuance will depend on the trend in high-resolution
+guidance over the next 24 hours.
 
-In the wake of the passing shortwave, upper level winds will turn
-northerly on Monday. Simultaneously, surface high pressure will
-build into the intermountain west promoting the development of more
-robust offshore winds. The orientation of the upper flow and surface
-gradient favors a more north/northeast wind direction for this
-event. Thus, strongest corridors of winds will likely be along and
-downwind of the San Bernardino County mtns (particularly the
-Cajon Pass) and Santa Ana mtns. At this time, winds are expected
-to peak on Tuesday with gusts 35-55 mph (locally higher) for the
-coastal slopes/foothills and downwind of passes. Local corridors
-of 25-40 mph through inland valleys. High fuel moistures from
-recent rainfall should keep elevated fire weather conditions at
-bay for this event.
+As a result of the offshore winds through mid-week, a considerable
+warming trend will occur, taking high temperatures from 5-10 degrees
+below average today, to 5-15 degrees above normal come Thursday.
+Highs look to top out in the mid to upper 70s across the coastal
+basin for Tue-Thu
 
-By Wednesday, upper level support diminishes, but models indicate
-that surface pressure gradients maintain as the surface high slowly
-slides southward. This may allow for the San Diego/Riverside County
-mtns and eastern valleys to become more favored as winds turn more
-easterly. However, lack of upper support should keep wind speeds
-relatively modest.
-
-Winds turn back onshore by late next week. Thereafter, global models
-tilt in the direction of weak upper troughing for the weekend. At
-the very least this will serve to cool temperatures back to near
-seasonal averages.
+Looking ahead towards the end of the week, offshore winds relax on
+Thursday, but stay weakly offshore into the weekend. This will trend
+temperatures down, but keep the dry and mostly clear skies in place.
+Ensembles are indicating yet another inside slider trough swinging
+from the Pac NW into the Great Basin Saturday-Sunday, setting up
+another period of potentially notable offshore winds. Early
+projections from ensembles suggest the pressure gradients may be a
+touch stronger than this week`s.
 
 &&
 
 .AVIATION...
-061700Z...Weak to locally breezy offshore flow with variable cloud
-cover at/above 15,000 ft MSL through tonight. Patchy low clouds with
-bases 4,000-6,000 ft MSL developing west of the mountains this
-evening. ISO-SCT showers over the coastal waters after 00Z. -SHRA
-may briefly reach the coastal areas after 10Z Mon, highest chance
-(15%) near KSAN. Offshore winds strengthen tonight into Mon AM,
-bringing gusts 20-35 kts to the foothill-adjacent valleys Mon,
-including vcnty KONT.
+070500Z...Very patchy low clouds with bases 4,000-6,000 ft MSL
+developing along the coastline and west of the mountains after 08Z.
+ISO-SCT showers over the coastal waters 06-15Z. -SHRA may briefly
+reach the coastal areas, highest chance (10%) near KSAN around 12z.
+After 15Z, mostly clear with unrestricted visibility through Monday
+evening.
+
+Northeast-east winds strengthen 14-16Z Monday with surface gusts 20-
+35 kt along the coastal mountain slopes and below the passes and
+canyons, including at KSNA, KSBD, and KONT. Winds continue through
+the afternoon, then strengthen further Monday night. Weak-moderate
+up/downdrafts over and SW/W of the mountains Monday morning through
+the afternoon, becoming moderate-strong Monday evening.
 
 &&
 
 .MARINE...
-Scattered showers will move over the coastal waters, mostly the
-outer waters, this evening through Monday morning. Showers could
-locally lead to reduced visibility and breezy, erratic winds. Low
-to moderate confidence in gusty northeast winds reaching 25 kts
-over portions of the outer waters periodically this evening
-through Tuesday morning. Otherwise, no additional hazardous marine
-conditions are expected through Thursday.
+Scattered showers will develop over the coastal waters tonight
+through Monday morning. Showers could locally reduce visibility.
+
+Gusty northeast to east winds develop Monday evening. This will
+result in periodic gusts of 20 to 30 kts, mainly in northern
+portions of the outer coastal waters. A Small Craft Advisory is
+effect for this area Monday evening through late Tuesday morning.
+Winds diminish Tuesday afternoon.
 
 &&
 
 .BEACHES...
-Water levels at high tide will increase, peaking Monday and Tuesday
-mornings around 7.1-7.2 ft MLLW. Current forecast surf heights are
-around 3-4 feet or less through Tuesday, so impacts will be limited
-to minor tidal overflow during the morning high tides. A Beach
-Hazards Statement remains in effect through 11 AM Wednesday for this
+Water levels at high tide will peak Monday and Tuesday mornings
+at 7.1-7.2 ft MLLW. Current forecast surf heights are around 2-4
+feet or less through Tuesday, so impacts will be limited to minor
+tidal overflow during the morning high tides. A Beach Hazards
+Statement remains in effect through 11 AM Wednesday for this
 low risk and contains additional details. Observed tide levels are
 running 1.0-1.2 feet above baseline astronomical projections.
+
+&&
+
+.SKYWARN...
+Skywarn activation is not requested. However weather spotters are
+encouraged to report significant weather conditions.
+
 
 &&
 
@@ -463,14 +485,17 @@ running 1.0-1.2 feet above baseline astronomical projections.
 CA...Beach Hazards Statement through Wednesday morning for Orange
      County Coastal Areas-San Diego County Coastal Areas.
 
-PZ...None.
+PZ...Small Craft Advisory from 6 PM Monday to 11 AM PST Tuesday for
+     Waters from San Mateo Point to the Mexican Border Extending
+     10 to 60 nm out including San Clemente Island.
+
 
 &&
 
 $$
 
-PUBLIC...KW
-AVIATION/MARINE/BEACHES...CSP
+PUBLIC...Munyan
+AVIATION/MARINE/BEACHES...SS
 
 
 </pre>
