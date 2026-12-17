@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-16T23:49:24+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-17T04:57:35+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -343,18 +343,16 @@
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=39&glossary=0">39</a> 
                             
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=40&glossary=0">40</a> 
-                            
-<a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=41&glossary=0">41</a> 
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-188
-FXUS66 KSGX 162002
+601
+FXUS66 KSGX 170038
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-1202 PM PST Wed Dec 16 2026
+438 PM PST Wed Dec 16 2026
 
 .SYNOPSIS...
 
@@ -435,19 +433,20 @@ this precipitation and how far south it treks is still uncertain.
 &&
 
 .AVIATION...
-161800Z...VFR with generally light winds at the TAF sites into Thu.
+170030Z...VFR with generally light winds at the TAF sites through
+Thursday afternoon.
 
 &&
 
 .MARINE...
 Seas of 6-9 feet south and west of San Clemente Island Thursday
-night into Friday. Winds and seas expected to increase Monday into
-Tuesday. Winds Monday will likely exceed 21 kt, with a 40-50 percent
-chance of wind gusts exceeding 34 kt. Strongest winds currently look
-like they will occur Monday afternoon and evening. Seas will
-increase through the day Monday with increasing chances of seas
-exceeding 9 ft. The period will be short, 6-9 sec. Choppy and steep
-seas are likely Monday into Tuesday.
+night into Friday. Winds and seas expected to increase next Monday
+with gusts exceeding 21 kts through Tuesday. Strongest winds
+currently look like they will occur Monday afternoon and evening
+with a 50-70% chance of gusts exceeding 34 kts during this period.
+Seas will increase through the day Monday with increasing chances of
+seas exceeding 10 ft. The period will be short, 6-9 sec. Choppy and
+steep seas are likely through Tuesday.
 
 &&
 
@@ -462,8 +461,8 @@ increasing tides could produce minor coastal flooding this weekend
 during early morning high tides.
 
 Surf will remain elevated Monday and Tuesday, with increasing tides
-and gusty onshore winds. Tides on Monday will be 7.38 ft MLLW and
-7.87 ft MLLW on Tuesday. Any lingering gusty winds during the high
+and gusty onshore winds. Tides on Monday will approach 7.3 ft MLLW and
+7.8 ft MLLW on Tuesday. Any lingering gusty winds during the high
 tide on Tuesday morning will increase the potential for more
 widespread coastal flooding.
 
@@ -495,7 +494,7 @@ PZ...None.
 $$
 
 PUBLIC...APR
-AVIATION/MARINE/BEACHES...CO
+AVIATION/MARINE/BEACHES...KW
 
 
 </pre>
