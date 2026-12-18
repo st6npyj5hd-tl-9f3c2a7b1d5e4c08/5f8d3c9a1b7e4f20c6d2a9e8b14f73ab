@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-17T21:51:35+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-18T04:07:53+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -348,13 +348,13 @@
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-844
-FXUS66 KSGX 171840
+881
+FXUS66 KSGX 172350
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-1040 AM PST Thu Dec 17 2026
+350 PM PST Thu Dec 17 2026
 
 .SYNOPSIS...
 
@@ -446,10 +446,25 @@ into the Christmas holiday, indicating a dry weather pattern for all.
 
 &&
 
-.AVIATION...
+.DISCUSSION...FOR EXTREME SOUTHWESTERN CALIFORNIA INCLUDING ORANGE...
+SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
+COUNTIES...
+
+
+...UPDATED AVIATION DISCUSSION...
+
+N...
 171800Z...VFR with generally light winds at the TAF sites through
 Friday morning. E to NE winds gusting 15-25 kts along coastal slopes
 and through mtn passes Friday morning.
+
+&&
+
+.AVIATION...
+180000Z...VFR with generally light winds at the TAF sites through
+Friday. E to NE winds strengthen slightly overnight along coastal
+slopes and through mtn passes. Gusts 20-35 kts expected for these
+areas through Friday afternoon.
 
 &&
 
@@ -457,7 +472,7 @@ and through mtn passes Friday morning.
 Seas of 6 to 8 feet south and west of San Clemente Island Friday
 morning into Saturday night. Winds and seas increase Monday into
 Tuesday. Winds Monday and Tuesday are expected to exceed 25 kt, with
-a 50-60 percent chance of wind gusts reaching or exceeding 34 kt.
+a 50-70 percent chance of wind gusts reaching or exceeding 34 kt.
 Strongest winds currently look like they will occur Monday afternoon
 and evening. Seas increase through the day Monday with increasing
 chances of seas exceeding 10 ft. The period will be short, 7 to 10
@@ -479,16 +494,17 @@ weekend during early morning high tides.
 Surf will remain elevated Monday and Tuesday, with increasing tides
 and gusty onshore winds. Tides on Monday will approach 7.3 ft MLLW
 and 7.8-7.9 ft MLLW on Tuesday. A 9-12 ft swell with a 7-10 second
-period from 290 degrees will increase surf (9-10 ft) Monday into
-Tuesday. Increased winds, tides, and surf will increase coastal
+period from 290 degrees will increase surf (9-10 ft) late Monday
+into Tuesday. Increased winds, tides, and surf will increase coastal
 flood potential and rip current risk.
 
-High tides will continue to increase through the middle to end of
-next week with the King Tides Dec 23-25. High tides next Wednesday
-through Friday have a high potential of exceeding 8 ft MLLW. Highest
-tide is expected Dec 24. Moderate to locally major impacts are
-likely for this time frame. Any elevated surf would exacerbate these
-impacts, but confidence in swell heights/surf is low at this time.
+Surf is expected to decrease by Wednesday. However, high tides will
+continue to increase through the middle to end of next week with the
+King Tides occurring Dec 23-25. High tides next Wednesday through
+Friday have a high potential of exceeding 8 ft MLLW. Highest tide is
+expected Dec 24. Moderate to locally major impacts are likely for
+this time frame. Any elevated surf would exacerbate these impacts,
+but confidence in swell heights/surf is low at this time.
 
 &&
 
@@ -528,7 +544,7 @@ PZ...Gale Watch from late Sunday night through Tuesday evening for
 $$
 
 PUBLIC...APR
-AVIATION/MARINE/BEACHES...CO
+AVIATION/MARINE/BEACHES...KW
 
 
 </pre>
