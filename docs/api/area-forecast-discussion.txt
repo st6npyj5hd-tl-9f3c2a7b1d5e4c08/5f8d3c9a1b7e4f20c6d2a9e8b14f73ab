@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-18T21:40:13+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-19T04:16:26+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -348,13 +348,13 @@
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-725
-FXUS66 KSGX 182139
+665
+FXUS66 KSGX 182326
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-139 PM PST Fri Dec 18 2026
+326 PM PST Fri Dec 18 2026
 
 .SYNOPSIS...
 
@@ -380,6 +380,8 @@ likely for the Christmas holiday.
 .DISCUSSION...FOR EXTREME SOUTHWESTERN CALIFORNIA INCLUDING ORANGE...
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
+
+...UPDATED AVIATION DISCUSSION...
 
 A ridge of high pressure sits over the Desert Southwest U.S. with
 crystal clear skies as a low pressure system drifts eastward over
@@ -442,20 +444,20 @@ Christmas holiday, indicating a dry weather pattern.
 &&
 
 .AVIATION...
-181800Z...VFR and SKC with light winds at the TAF sites through
-Saturday morning. E to NE winds gust to 25-30 kts along coastal
-slopes and through mountain passes through this afternoon.
+190000Z...VFR and SKC with light winds at the TAF sites through
+Saturday. E to NE winds gust to 25-30 kts along coastal slopes and
+through mountain passes through this evening.
 
 &&
 
 .MARINE...
-Seas of 6 to 9 feet south and west of San Clemente Island this
-morning into Saturday night. Winds and seas increase Monday morning
-and continue into Tuesday. Gales are expected Monday through Monday
+Seas of 6 to 9 feet south and west of San Clemente Island expected
+into Saturday night. Winds and seas increase Monday morning and
+remain high into Tuesday. Gales are expected Monday through Monday
 night, creating hazardous and steep sea conditions, likely exceeding
 10 feet (30-40% chance of exceeding 12 feet). Winds and seas will
-slowly diminish later Tuesday. Check the Marine Weather Message
-for details on the Gale Watch.
+slowly diminish later Tuesday. Check the Marine Weather Message for
+details on the Gale Watch.
 
 &&
 
@@ -464,25 +466,28 @@ A long period swell from the west northwest will generate surf of 4-
 8 feet, highest along west-facing beaches. High tides will increase
 over the coming week. The combination of high surf and the
 increasing tides is expected to produce minor coastal flooding this
-weekend, especially during early morning high tides. Increased swell
-and surf associated with a storm on Monday will continue to generate
-hazardous swimming conditions as well as the threat of coastal
-flooding while tides continue to rise. Surf is expected to decrease
-by Wednesday. However, high tides will continue to increase as king
-tides occur Dec 23-25. These king tides Wednesday through Friday
-have a high potential of exceeding 8 feet MLLW, highest on Dec 24.
-Moderate to locally major impacts are likely for this time frame.
-Any elevated surf would exacerbate these impacts, but confidence in
-elevated surf is low at this time. Check the Coastal Hazard Message
-for details and updates on the Coastal Flood Advisory, the Coastal
-Flood Watch, the High Surf Advisory, and the Beach Hazards
-Statement.
+weekend, especially during early morning high tides.
+
+Increased swell and surf associated with a storm on Monday will
+continue to generate hazardous swimming conditions as well as the
+threat of coastal flooding while tides continue to rise. Surf is
+expected to decrease by Wednesday. However, high tides will continue
+to increase as king tides occur Dec 23-25. These king tides
+Wednesday through Friday have a high potential of exceeding 8 feet
+MLLW, highest on Dec 24. Moderate to locally major impacts are
+likely for this time frame. Any elevated surf would exacerbate these
+impacts, but confidence in elevated surf is low at this time.
+
+Check the Coastal Hazard Message for details and updates on the
+Coastal Flood Advisory, the Coastal Flood Watch, the High Surf
+Advisory, and the Beach Hazards Statement.
 
 &&
 
 .SKYWARN...
 Skywarn activation is not requested. However weather spotters are
 encouraged to report significant weather conditions.
+
 
 &&
 
@@ -515,7 +520,7 @@ PZ...Gale Watch from late Sunday night through Tuesday evening for
 $$
 
 PUBLIC...APR
-AVIATION/MARINE/BEACHES...MM
+AVIATION/MARINE/BEACHES...CSP
 
 
 </pre>
