@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-19T16:38:32+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-19T20:48:09+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -348,13 +348,13 @@
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-377
-FXUS66 KSGX 191111
+139
+FXUS66 KSGX 191742
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-311 AM PST Sat Dec 19 2026
+942 AM PST Sat Dec 19 2026
 
 .SYNOPSIS...
 
@@ -451,38 +451,40 @@ the north through Christmas.
 &&
 
 .AVIATION...
-191100Z...Mostly clear with unrestricted visibility through Sunday
-morning.
+191800Z...Mostly clear with unrestricted visibility through Sunday
+afternoon.
 
 &&
 
 .MARINE...
 Combined seas 7 to 8 ft south of San Clemente Island through Sunday
 morning. Winds and seas increase Monday morning and remain high into
-Tuesday. West to northwest winds gusting 30-35 kt expected Monday
+Tuesday. West to northwest winds gusting 30-40 kt expected Monday
 morning through Tuesday morning, creating hazardous and steep seas,
 likely exceeding 10 feet. Winds and seas will slowly diminish
-Tuesday afternoon. See the Gale Watch for more details.
+Tuesday afternoon, but will remain hazardous to small craft
+through Wednesday morning. See the Gale Watch for more details.
 
 &&
 
 .BEACHES...
 A long period swell from the west northwest will generate surf of 4-
-8 feet, highest along west-facing beaches in southern San Diego
-County this weekend. High tides will increase over the coming week.
-The combination of high surf and the increasing tides is expected to
-produce minor coastal flooding this weekend during early morning
-high tides.
+8 feet, highest along west-facing beaches in San Diego County this
+weekend. Morning high tides will increase over the coming week,
+initially to 6.5-7.5 feet MLLW this weekend. The combination of high
+surf and the increasing tides is expected to produce minor coastal
+flooding this weekend during early morning high tides.
 
 Increased swell and surf associated with a storm on Monday will
-continue to generate hazardous swimming conditions as well as the
-threat of coastal flooding as tides continue to rise. King Tides
-occur Dec 23-25, though surf will be lower during this time. These
-King Tides Wednesday through Friday have a high potential of
-exceeding 8 feet MLLW, highest on Dec 24. Moderate to locally major
-impacts are likely for this time frame. Any elevated surf would
-exacerbate these impacts, but confidence in elevated surf is low at
-this time.
+continue to generate hazardous surf and swimming conditions, as well
+as the threat of coastal flooding as tides continue to rise to 7.5
+to 8.5 feet MLLW. King Tides (peak tides) occur Dec 23-25, though
+surf will be lower during this period, decreasing late Tue 22
+through Thu 24. King Tides Wednesday through Friday have a high
+potential of exceeding 8 feet MLLW, highest on Dec 24. Moderate to
+locally major impacts are likely for this time frame. Any elevated
+surf would exacerbate these impacts, but chances for elevated surf
+is low at this time.
 
 Check the Coastal Hazard Message for details and updates on the
 Coastal Flood Advisory, the Coastal Flood Watch, the High Surf
@@ -493,7 +495,6 @@ Advisory, and the Beach Hazards Statement.
 .SKYWARN...
 Skywarn activation is not requested. However weather spotters are
 encouraged to report significant weather conditions.
-
 
 &&
 
@@ -526,7 +527,7 @@ PZ...Gale Watch from late Sunday night through Tuesday evening for
 $$
 
 PUBLIC...KW
-AVIATION/MARINE/BEACHES...SS
+AVIATION/MARINE/BEACHES...CSP
 
 
 </pre>
