@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-20T21:11:38+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-21T04:28:28+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -131,10 +131,10 @@
                                     <a href="https://www.weather.gov/wrn/wea">Wireless Emergency Alerts</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
+                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
+                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
                                 </li>
                                                             <li>
                                     <a href="https://www.weather.gov/coop/">Cooperative Observers</a>
@@ -348,13 +348,13 @@
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-955
-FXUS66 KSGX 202025
+764
+FXUS66 KSGX 210008
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-1225 PM PST Sun Dec 20 2026
+408 PM PST Sun Dec 20 2026
 
 .SYNOPSIS...
 
@@ -450,20 +450,36 @@ persisting through the Christmas holiday into next weekend.
 
 &&
 
-.AVIATION...
-201800Z...Mostly clear with unrestricted visibility through early
-Sunday afternoon. Increasing low/mid level clouds (3000-5000 kft
-MSL) fill into the coastal basin this evening. Clouds lower slightly
-overnight with patchy MVFR conditions appearing as ISO -SHRA begins
-to develop after 03Z Mon. -SHRA become more widespread 09-19Z, then
-end for most areas outside of the mountains and southern SD Co by
-21Z Mon.
+.DISCUSSION...FOR EXTREME SOUTHWESTERN CALIFORNIA INCLUDING ORANGE...
+SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
+COUNTIES...
 
-Breezy west to southwest winds over the mtns and desert slopes today
-gusting 25-40 mph. Winds strengthen and spread into most of the
-coastal basin after 15Z Mon, with NW gusts 20-30 mph along the
-coasts and W gusts 40-55 mph over the mtns into the deserts, locally
-60+ mph through passes.
+.SHORT TERM...
+
+
+&&
+
+.LONG TERM...
+
+
+&&
+
+.AVIATION...
+210000Z...Mostly clear with unrestricted visibility through early
+evening. Increasing low/mid level clouds (3000-5000 ft MSL) fill
+into the coastal basin by later this evening. Cloud decks will
+gradually rise going into the morning hours with patchy MVFR
+conditions appearing as ISO -SHRA begins to develop after 03Z Mon.
+-SHRA become more widespread 09-19Z Mon., then end for most areas
+outside of the mountains and southern SD Co by 21Z Mon. SCT-BKN CIGs
+4000-6000 ft will be in place thereafter throughout the remainder of
+the forecast period.
+
+Breezy west to southwest winds over the mtns and desert slopes
+through this evening, gusting 25-40 mph. Winds strengthen and spread
+into most of the coastal basin after 15Z Mon, with NW gusts 20-30
+mph along the coasts and W gusts 40-55 mph over the mtns into the
+deserts, locally 60+ mph through passes.
 
 &&
 
@@ -506,12 +522,6 @@ Advisory, and the Beach Hazards Statement.
 
 &&
 
-.SKYWARN...
-Skywarn activation is not requested. However weather spotters are
-encouraged to report significant weather conditions.
-
-&&
-
 .SGX WATCHES/WARNINGS/ADVISORIES...
 CA...Coastal Flood Advisory until 4 AM PST Tuesday for San Diego
      County Coastal Areas.
@@ -527,8 +537,8 @@ CA...Coastal Flood Advisory until 4 AM PST Tuesday for San Diego
      afternoon for Orange County Coastal Areas-San Diego County
      Coastal Areas.
 
-     Wind Advisory from 4 PM this afternoon to 4 AM PST Tuesday for
-     Apple and Lucerne Valleys-San Bernardino County Mountains.
+     Wind Advisory until 4 AM PST Tuesday for Apple and Lucerne
+     Valleys-San Bernardino County Mountains.
 
      Wind Advisory from 4 AM Monday to 4 AM PST Tuesday for Coachella
      Valley-Riverside County Mountains-San Diego County Deserts-
@@ -557,7 +567,7 @@ PZ...Gale Warning from 3 AM Monday to 10 AM PST Tuesday for Coastal
 $$
 
 PUBLIC...APR
-AVIATION/MARINE/BEACHES...CSP
+AVIATION/MARINE/BEACHES...Stewey
 
 
 </pre>
