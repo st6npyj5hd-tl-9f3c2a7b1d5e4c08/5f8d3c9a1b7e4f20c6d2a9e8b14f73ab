@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-22T22:48:46+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-23T05:07:07+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -346,13 +346,13 @@
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-204
-FXUS66 KSGX 222001
+136
+FXUS66 KSGX 222356
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-1201 PM PST Tue Dec 22 2026
+356 PM PST Tue Dec 22 2026
 
 .SYNOPSIS...
 
@@ -375,6 +375,9 @@ National Weather Service San Diego CA
 .DISCUSSION...FOR EXTREME SOUTHWESTERN CALIFORNIA INCLUDING ORANGE...
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
+
+
+...UPDATED AVIATION DISCUSSION FOR THE 00Z TAF ISSUANCE...
 
 Mostly clear skies today with periods of weak to locally moderate
 north to northwest winds. As of 11 AM, most wind gusts have been 30
@@ -410,34 +413,31 @@ coming days.
 &&
 
 .AVIATION...
-221800Z...Aside from SCT lower clouds over the San Bernardino
-Mountains, mostly clear skies have returned to the region. VFR
-conditions will prevail throughout the period.
+230000Z...Coastal areas...FEW-SCT clouds with bases 3000 ft MSL.
+Otherwise, clear with unrestricted VIS.
 
-Gusty northerly to NNE winds to 20-30 mph will continue over the
-coastal foothills, through the eastern IE, and in the deserts this
-morning and afternoon. Winds will briefly diminish this evening
-before turn easterly to NE tonight and strengthening to 20-35 mph
-(gusts) over the coastal foothills into inland valleys.
+N to NNE winds gusting 20-30 mph will continue over the coastal
+foothills, through the eastern IE, and in the deserts this
+afternoon. Winds will briefly weaken this evening before turning
+easterly to NE tonight and strengthening with gusts 20-35 mph over
+the coastal foothills into inland valleys. Winds will again weaken
+late Wednesday morning.
 
 &&
 
 .MARINE...
-Northerly gusts 20-25 knots continue over the coastal waters this
-morning, mostly over the outer coastal waters. Winds slowly weaken
-this afternoon and evening, but seas remain elevated, generating
-hazardous conditions to small craft through early Wednesday morning.
-A Small Craft Advisory is in effect through 4 AM Wednesday. See
-these products for additional details.
+Northerly winds slowly weaken this afternoon and evening, but seas
+remain elevated, generating conditions hazardous to small craft
+through early Wednesday morning. A Small Craft Advisory is in effect
+through 4 AM Wednesday. See these products for additional details.
 
 &&
 
 .BEACHES...
-Elevated surf of 4-7 feet this morning for west-facing beaches will
-gradually wane throughout the day today, giving way to much lower
-surf for Wednesday-Thursday. The next swell looks to arrive on
+Surf will gradually subside this afternoon, giving way to much lower
+surf for Wednesday-Thursday. The next swell will likely arrive on
 Friday, but is fairly low in amplitude, leading to elevated surf up
-to 3-6 feet for west-facers.
+to 3-6 feet for west-facing beaches.
 
 Meanwhile, tides continue to rise each day as we approach the King
 Tide, peaking on Thursday 12/24.
@@ -447,9 +447,9 @@ before decreasing to 7.5 feet or so by Saturday. These tides may
 break the all time tidal records on Thursday (recently set in
 November, and previously, this past October), possible as early as
 Wednesday. Despite the waning surf, these near-record high tides
-will bring moderate to locally major coastal flooding impacts each
-morning high tide through Friday. With this, a Coastal Flood Warning
-remains in effect through Friday.
+will bring moderate to locally major coastal flooding impacts with
+each morning high tide through Friday. With this, a Coastal Flood
+Warning remains in effect through Friday.
 
 &&
 
@@ -463,9 +463,6 @@ encouraged to report significant weather conditions.
 .SGX WATCHES/WARNINGS/ADVISORIES...
 CA...Coastal Flood Warning until 3 PM PST Friday for Orange County
      Coastal Areas-San Diego County Coastal Areas.
-
-     High Surf Advisory until 2 PM PST this afternoon for San Diego
-     County Coastal Areas.
 
      Cold Weather Advisory from 11 PM this evening to 9 AM PST
      Wednesday for Coachella Valley-San Bernardino and Riverside
@@ -486,7 +483,7 @@ PZ...Small Craft Advisory until 4 AM PST Wednesday for Coastal Waters
 $$
 
 PUBLIC...CO
-AVIATION/MARINE/BEACHES...CSP
+AVIATION/MARINE/BEACHES...PG
 
 
 </pre>
