@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-23T22:38:44+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-24T05:14:17+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -346,13 +346,13 @@
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-455
-FXUS66 KSGX 232055
+993
+FXUS66 KSGX 240012
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-1255 PM PST Wed Dec 23 2026
+412 PM PST Wed Dec 23 2026
 
 .SYNOPSIS...
 
@@ -376,6 +376,9 @@ National Weather Service San Diego CA
 .DISCUSSION...FOR EXTREME SOUTHWESTERN CALIFORNIA INCLUDING ORANGE...
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
+
+
+...UPDATED AVIATION DISCUSSION FOR 00Z TAF ISSUANCE...
 
 Temperatures around the area this morning were well below normal,
 with morning lows bottoming out in the low to mid 20s for the High
@@ -437,14 +440,14 @@ its impacts on SoCal, remains low this far out.
 &&
 
 .AVIATION...
-231730Z...Mostly clear skies with unrestricted VIS into Thursday.
+240000Z...Clear skies with unrestricted VIS into Thursday.
 
 &&
 
 .MARINE...
 No hazardous marine conditions are expected through Sunday. There is
-a 50-60 percent chance of wind gusts exceeding 21 kt Monday and a 60
-percent chance Tuesday.
+a 30-60 percent chance of wind gusts exceeding 21 kt Monday
+evening into Tuesday morning.
 
 &&
 
@@ -455,8 +458,8 @@ around 7.5 feet or so by Saturday. Chances of these tides breaking
 all time records have decreased due to the decrease in difference
 between the actual tide observation and the predicted astronomical
 tides. Despite surf staying low through midweek, these high tides
-will result in coastal flooding in areas where flood prevention
-actions were not taken with each morning high tide through Friday. A
+will result in coastal flooding through Friday with each morning
+high tide in areas where flood prevention actions were not taken. A
 Coastal Flood Warning remains in effect through Friday.
 
 A 3-5 ft swell from 290 degrees with a period of 13-16 seconds will
@@ -466,6 +469,12 @@ with an increasing period. This will increase chances for elevated
 to high surf for Sunday. High tides above 6 ft Saturday and Sunday
 with increasing surf will continue risk of coastal flooding through
 the weekend.
+
+&&
+
+.SKYWARN...
+Skywarn activation is not requested. However weather spotters are
+encouraged to report significant weather conditions.
 
 &&
 
@@ -483,7 +492,7 @@ PZ...None.
 $$
 
 PUBLIC...Zuber
-AVIATION/MARINE/BEACHES...CO
+AVIATION/MARINE/BEACHES...PG
 
 
 </pre>
