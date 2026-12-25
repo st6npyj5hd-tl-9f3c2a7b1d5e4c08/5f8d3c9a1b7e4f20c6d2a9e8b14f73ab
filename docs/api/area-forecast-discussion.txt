@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-24T22:33:45+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-25T04:57:59+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -131,10 +131,10 @@
                                     <a href="https://www.weather.gov/wrn/wea">Wireless Emergency Alerts</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
+                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
+                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
                                 </li>
                                                             <li>
                                     <a href="https://www.weather.gov/coop/">Cooperative Observers</a>
@@ -348,13 +348,13 @@
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-300
-FXUS66 KSGX 241957
+327
+FXUS66 KSGX 242319
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-1157 AM PST Thu Dec 24 2026
+319 PM PST Thu Dec 24 2026
 
 .SYNOPSIS...
 
@@ -379,16 +379,19 @@ National Weather Service San Diego CA
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
 
+
+...UPDATED AVIATION DISCUSSION...
+
 Merry Christmas Eve! Visible satellite shows high clouds over
-Central CA this morning, poised to move into parts of SoCal later
-today, spreading eastward into the evening. Any cloud cover should
-move out efficiently by tonight, paving the way for clear skies for
-Santa to deliver gifts. Hopefully Santa is dressed warmly as
-abnormally cold temperatures will persist through Friday morning,
-with lows in the 30s and low 40s for most coastal/valley areas, and
-20s to low 30s for the mountains, deserts, and some inland spots.
-Unfortunately, it seems Santa won`t get to enjoy a warm SoCal
-Christmas this year!
+Central CA this afternoon, poised to move into parts of SoCal
+later today, spreading eastward into the evening. Any cloud cover
+should move out efficiently by tonight, paving the way for clear
+skies for Santa to deliver gifts. Hopefully Santa is dressed
+warmly as abnormally cold temperatures will persist through Friday
+morning, with lows in the 30s and low 40s for most coastal/valley
+areas, and 20s to low 30s for the mountains, deserts, and some
+inland spots. Unfortunately, it seems Santa won`t get to enjoy a
+warm SoCal Christmas this year!
 
 Christmas Day will be the last below-normal day through at least
 early next week, with highs generally in the low to mid 60s. A
@@ -443,13 +446,14 @@ outside or will be traveling.
 &&
 
 .AVIATION...
-241800Z...Clear skies with unrestricted VIS into Friday.
+242315Z...FEW-SCT clouds at/above 20,000 ft MSL and unrestricted vis
+through Friday afternoon.
 
 &&
 
 .MARINE...
 No hazardous marine conditions are expected through Sunday. There is
-a 40-70 percent chance of wind gusts exceeding 21 kt Monday evening
+a 40-70 percent chance of wind gusts exceeding 21 kt Monday night
 into Tuesday morning. There is potential for additional periods of
 elevated winds and high seas for the end of next week.
 
@@ -465,13 +469,13 @@ through Friday afternoon.
 
 A 3-5 ft swell from 290 degrees with a period of 13-16 seconds will
 arrive late Friday into Saturday, increasing surf to 3-6 ft with
-sets to 7 ft, highest on west-facing beaches. A 4-6 ft swell with
-a 14-16 second period from 280-290 degrees will arrive on Sunday,
-continuing chances for elevated to high surf for Sunday.
-Preliminary surf heights look to be 4-8 ft with sets to 10 ft in
-San Diego County and 3-6 ft with sets to 7 ft in Orange County.
-High tides above 6 ft Saturday and Sunday with increasing surf
-will continue risk of coastal flooding through the weekend.
+sets to 7 ft, highest on west-facing beaches. A 4-6 ft swell with a
+14-16 second period from 280-290 degrees will arrive on Sunday,
+continuing chances for elevated to high surf for Sunday. Preliminary
+surf heights look to be 4-8 ft with sets to 10 ft in San Diego
+County and 3-6 ft with sets to 7 ft in Orange County. High tides
+above 6 ft Saturday and Sunday with increasing surf will continue
+risk of minor coastal flooding through the weekend.
 
 A very active period of increased surf is expected next week. More
 details will be available in the coming days, but periods of high
@@ -479,25 +483,19 @@ surf (7+ ft) are expected.
 
 &&
 
-.HYDROLOGY...
-Heavy rainfall/snowfall may arrive as early as mid to late next
-week, with latest guidance slowing the system and potentially
-pushing precipitation chances later until after the first of the
-new year. With the expected rainfall next week, there is around a
-34% chance of exceeding Action flood stage on the San Diego River
-at Fashion Valley, and around an 18% chance of exceeding Minor
-flood stage by January 2nd. For further north, where rainfall is
-expected to generally be higher, there is currently around a 20%
-chance of exceeding Action flood stage on the Santa Margarita at
-Ysidora and only a 7% chance of exceeding Minor flood stage. These
-percentages are likely to change as confidence increases with
-precipitation amounts in the coming days.
+.SKYWARN...
+Skywarn activation is not requested. However weather spotters are
+encouraged to report significant weather conditions.
+
 
 &&
 
 .SGX WATCHES/WARNINGS/ADVISORIES...
 CA...Coastal Flood Warning until 3 PM PST Friday for Orange County
      Coastal Areas-San Diego County Coastal Areas.
+
+     Coastal Flood Advisory from 3 PM Friday to 2 PM PST Sunday for
+     Orange County Coastal Areas-San Diego County Coastal Areas.
 
 PZ...None.
 
@@ -506,7 +504,7 @@ PZ...None.
 $$
 
 PUBLIC...Zuber
-AVIATION/MARINE/BEACHES...CO
+AVIATION/MARINE/BEACHES...SS
 
 
 </pre>
