@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-25T04:57:59+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-25T13:14:16+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -131,10 +131,10 @@
                                     <a href="https://www.weather.gov/wrn/wea">Wireless Emergency Alerts</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
+                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
+                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
                                 </li>
                                                             <li>
                                     <a href="https://www.weather.gov/coop/">Cooperative Observers</a>
@@ -345,18 +345,31 @@
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=40&glossary=0">40</a> 
                             
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=41&glossary=0">41</a> 
+                            
+<a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=42&glossary=0">42</a> 
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-327
-FXUS66 KSGX 242319
+637
+FXUS66 KSGX 251050
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-319 PM PST Thu Dec 24 2026
+250 AM PST Fri Dec 25 2026
+
+...New AVIATION, MARINE, BEACHES...
 
 .SYNOPSIS...
+Strengthening high pressure aloft will bring warming for the
+weekend with Sunday high temperatures as much as 5 to 10 degrees
+above average for the coast and valleys. Santa Ana winds for
+Sunday morning into Monday morning will gust to 30 to 40 mph along
+and below the coastal slopes of the mountains. A wetter pattern is
+expected to develop by Monday night and Tuesday of next week and
+continue into January with heavier precipitation and stronger
+winds developing later next week around New Year`s Eve or New
+Year`s Day.
 
  KEY MESSAGES
 
@@ -379,123 +392,117 @@ National Weather Service San Diego CA
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
 
+.SHORT TERM (Today through Sunday)...
+A low pressure system moving inland through central and northern
+California will cool high temperatures a few degrees today for the
+valleys, inland coastal areas, and the coastal slopes of the
+mountains. Strengthening high pressure aloft will bring warming
+for the weekend with high temperatures on Sunday 5 to 10 degrees
+above average for the coast and valleys and around 5 degrees above
+average for the mountains and deserts. High temperatures on Sunday
+for the coast and valleys will be mostly in the 70s, for the
+mountains in the mid 40s to mid 60s, in the high desert around
+60, and for the lower deserts in the lower to mid 70s.
 
-...UPDATED AVIATION DISCUSSION...
+Cold nights will gradually warm with frost in portions of the
+valleys becoming patchier with decreasing coverage each night.
+East to northeasterly Santa Ana winds will develop on Sunday
+morning and continue into Monday morning with the stronger gusts
+along and below the coastal slopes of the mountains to 30 to 40
+mph and isolated gusts to 50 mph in the San Diego County
+mountains.
 
-Merry Christmas Eve! Visible satellite shows high clouds over
-Central CA this afternoon, poised to move into parts of SoCal
-later today, spreading eastward into the evening. Any cloud cover
-should move out efficiently by tonight, paving the way for clear
-skies for Santa to deliver gifts. Hopefully Santa is dressed
-warmly as abnormally cold temperatures will persist through Friday
-morning, with lows in the 30s and low 40s for most coastal/valley
-areas, and 20s to low 30s for the mountains, deserts, and some
-inland spots. Unfortunately, it seems Santa won`t get to enjoy a
-warm SoCal Christmas this year!
+&&
 
-Christmas Day will be the last below-normal day through at least
-early next week, with highs generally in the low to mid 60s. A
-shortwave moving across late tomorrow could bring some brief, gusty
-winds for the desert mountain slopes and High Desert, although gusts
-generally should be below 40 mph except for the most wind-prone
-areas. As the shortwave passes, upper level ridging will build on
-the backside, initiating a decent warming trend for the weekend.
-Highs are expected to warm to 2-7 degrees above normal for Saturday
-afternoon, and 5-12 degrees above normal for Sunday. Similar to
-Friday, another shortwave trough will progress across the region on
-Sunday, with gusty offshore winds for Sunday morning into early
-Monday morning.
-
-The pattern changes drastically next week. The first system will
-arrive Monday and Tuesday as a trough stretching from northern
-Canada down towards Baja. This trough could bring some gusty winds,
-especially for the coastal waters and mountains/deserts, while also
-providing some light precipitation for the coastal and valley areas.
-Moisture will be limited in the low and mid levels with this open
-trough, so most likely precipitation amounts are only 0.01-0.15" for
-the aforementioned areas. There is around a 30-40% chance for some
-coastal basin areas to receive closer to 0.25" Monday night into
-Tuesday morning, primarily the northern San Diego County/Orange
-County area. Snow Level for this first system will be falling from
-6000ft to closer to 5500ft by Tuesday morning, but much of the
-moisture is expected to be west of the mountains. Still, even with
-limited QPF, some of the higher terrain could see a dusting up to
-around an inch of snow through Tuesday morning.
-
-As this trough moves out on Tuesday, a secondary but much larger low
-off the coast of Canada will begin to make its presence known, with
-cooler air prevailing over the region. This low will be much more
-slow moving, with potential impacts as early as Wednesday and as
-late as January 2nd. At this point, guidance remains split on how
-far south the system will travel and the associated impacts for
-SoCal, but confidence is high for at least some rainfall/snowfall
-with this larger low. ECMWF ensemble members have slowed the system,
-with associated impacts holding off until after the new year, while
-the GFS remains more progressive with it and establishing rain/snow
-by New Years Eve. Snow levels are expected to be a bit higher which
-might limit snowfall in the higher terrain and result in more
-widespread moderate to heavy rain. Still, larger impacts are
-generally favored for areas further north (Ventura and northward)
-while further south are currently expected to see more minor to
-locally moderate impacts. Timing and impact confidence will increase
-in the coming days. Looking at the slower trend, however, the
-heaviest rain may hold off until after New Years Eve. Please keep a
-close eye on the forecast, especially if you have NYE holiday plans
-outside or will be traveling.
+.LONG TERM (Monday through Thursday)...
+Lighter precipitation will begin to spread into southwestern
+California on Monday night and Tuesday with heavier precipitation
+in northern and central California spreading into southwestern
+California late next week.
 
 &&
 
 .AVIATION...
-242315Z...FEW-SCT clouds at/above 20,000 ft MSL and unrestricted vis
-through Friday afternoon.
+251200Z...FEW-SCT clouds at/above 20,000 ft MSL and unrestricted vis
+through early Saturday morning. There is a 10-20% chance of patchy
+low clouds over the coastal waters and locally into the coastal
+areas after 08z Saturday.
 
 &&
 
 .MARINE...
 No hazardous marine conditions are expected through Sunday. There is
-a 40-70 percent chance of wind gusts exceeding 21 kt Monday night
-into Tuesday morning. There is potential for additional periods of
-elevated winds and high seas for the end of next week.
+a 50-75 percent chance of wind gusts exceeding 21 kts Monday night
+into Tuesday morning. There is increasing potential for additional
+periods of elevated winds and high seas late Tuesday through the end
+of next week.
 
 &&
 
 .BEACHES...
-High tide on Friday will be between 7.5-7.75 ft MLLW, falling to
-around 7.2-7.4 feet by Saturday. Despite surf staying low through
-midweek, these high tides will result in coastal flooding through
-Friday with each morning high tide in areas where flood prevention
-actions were not taken. A Coastal Flood Warning remains in effect
-through Friday afternoon.
+High tide around 9 AM this morning will be between 7.6-7.7 ft MLLW.
+While surf will continue to be low for this morning`s high tide,
+coastal flooding is likely in areas where flood prevention actions
+were not taken. A Coastal Flood Warning remains in effect through
+3 PM this afternoon.
 
-A 3-5 ft swell from 290 degrees with a period of 13-16 seconds will
-arrive late Friday into Saturday, increasing surf to 3-6 ft with
-sets to 7 ft, highest on west-facing beaches. A 4-6 ft swell with a
-14-16 second period from 280-290 degrees will arrive on Sunday,
-continuing chances for elevated to high surf for Sunday. Preliminary
-surf heights look to be 4-8 ft with sets to 10 ft in San Diego
-County and 3-6 ft with sets to 7 ft in Orange County. High tides
-above 6 ft Saturday and Sunday with increasing surf will continue
-risk of minor coastal flooding through the weekend.
+Saturday morning`s high tides will fall to around 7.2-7.3 feet MLLW.
+Additionally, a NW swell (290 degrees, 3-4 ft at 13-16) arrives
+tonight into Saturday, with a reinforcing swell (~290 degrees, 4-5
+ft at 14-16 sec) for Sunday into Monday. These swells will increase
+surf to 3-6 ft with sets to 7 ft, highest on west-facing beaches,
+for Saturday. On Sunday, surf heights will be closer to 4-7 feet
+with sets to 8-9 feet in San Diego County and 3-6 ft with sets to 7
+ft in Orange County. High tides above 6 ft Saturday and Sunday with
+the increasing surf will continue the risk of minor coastal flooding
+through the weekend. A Coastal Flood Advisory takes place of the
+warning at 3 PM this afternoon, in effect until 2 PM Sunday
+afternoon.
 
 A very active period of increased surf is expected next week. More
 details will be available in the coming days, but periods of high
-surf (7+ ft) are expected.
+surf (7-10+ ft) are expected Tuesday-Thursday.
 
 &&
 
-.SKYWARN...
-Skywarn activation is not requested. However weather spotters are
-encouraged to report significant weather conditions.
+.HYDROLOGY...
+Precipitation is expected to develop around Monday night and
+Tuesday of next week with totals through Wednesday afternoon
+generally light. Through Wednesday afternoon, ECMWF ensemble 50th
+percentile rainfall and liquid-equivent above the snow level for
+Orange and southwestern San Bernardino Counties ranges from around
+0.50 inch near the coast to 1 to 1.5 inches along the coastal
+slopes of the San Bernardino County mountains. For San Diego
+County, rainfall ranges from 0.25 to 0.50 inch near the coast to
+0.50 to 1 inch in the mountains.
 
+Heavier precipitation becomes more likely for late next week into
+early in the first full week in January. Through Monday of that
+week, ECMWF ensemble 50th percentile rainfall and liquid-equivent
+above the snow level for Orange and southwestern San Bernardino
+Counties ranges from around 3.5 to 4 inches near the coast to 9 to
+12 inches along the coastal slopes of the San Bernardino County
+mountains. For San Diego County, the 50th percentile rainfall
+ranges from 3.5 to 4 inches near the coast to 5 to 7 inches in the
+mountains.
+
+Snow levels will mostly be above 6500 to 7000 feet with the
+heavier snowfall above 7500 feet and the heaviest snowfall above
+8000 feet.
 
 &&
 
 .SGX WATCHES/WARNINGS/ADVISORIES...
-CA...Coastal Flood Warning until 3 PM PST Friday for Orange County
-     Coastal Areas-San Diego County Coastal Areas.
+CA...Coastal Flood Warning until 3 PM PST this afternoon for Orange
+     County Coastal Areas-San Diego County Coastal Areas.
 
-     Coastal Flood Advisory from 3 PM Friday to 2 PM PST Sunday for
-     Orange County Coastal Areas-San Diego County Coastal Areas.
+     Coastal Flood Advisory from 3 PM this afternoon to 2 PM PST
+     Sunday for Orange County Coastal Areas-San Diego County
+     Coastal Areas.
+
+     Frost Advisory until 8 AM PST this morning for Coachella Valley-
+     San Bernardino and Riverside County Valleys-The Inland
+     Empire-San Diego County Deserts-San Diego County Valleys.
 
 PZ...None.
 
@@ -503,8 +510,8 @@ PZ...None.
 
 $$
 
-PUBLIC...Zuber
-AVIATION/MARINE/BEACHES...SS
+PUBLIC...17
+AVIATION/MARINE/BEACHES...Munyan
 
 
 </pre>

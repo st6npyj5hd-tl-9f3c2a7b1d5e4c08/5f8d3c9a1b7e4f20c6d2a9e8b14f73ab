@@ -2,7 +2,7 @@
 <dwml version="1.0" xmlns:xsd="https://www.w3.org/2001/XMLSchema" xmlns:xsi="https://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://graphical.weather.gov/xml/DWMLgen/schema/DWML.xsd">
   <head>
     <product concise-name="dwmlByDay" operational-mode="developmental" srsName="WGS 1984">
-      <creation-date refresh-frequency='PT1H'>2026-12-24T12:28:51-08:00</creation-date>
+      <creation-date refresh-frequency='PT1H'>2026-12-25T00:38:47-08:00</creation-date>
      <category>current observations and forecast</category>
     </product>
     <source>
@@ -21,13 +21,13 @@
   </location>
 <moreWeatherInformation applicable-location="point1">https://forecast.weather.gov/MapClick.php?lat=32.8&amp;lon=-117.06</moreWeatherInformation>
   <time-layout time-coordinate="local" summarization="12hourly">
-    <layout-key>k-p6h-n1-1</layout-key>      <start-valid-time>2026-12-24T20:00:00-08:00</start-valid-time>
-      <end-valid-time>2026-12-25T04:57:59-08:00</end-valid-time>
+    <layout-key>k-p6h-n1-1</layout-key>      <start-valid-time>2026-12-25T05:00:00-08:00</start-valid-time>
+      <end-valid-time>2026-12-25T13:14:17-08:00</end-valid-time>
   </time-layout>
 
   <time-layout time-coordinate="local" summarization="12hourly">
     <layout-key>k-p12h-n14-1</layout-key>
-      <start-valid-time period-name="Tonight">2026-12-24T20:00:00-08:00</start-valid-time>
+      <start-valid-time period-name="Overnight">2026-12-25T05:00:00-08:00</start-valid-time>
       <start-valid-time period-name="Christmas Day">2026-12-25T06:00:00-08:00</start-valid-time>
       <start-valid-time period-name="Friday Night">2026-12-25T18:00:00-08:00</start-valid-time>
       <start-valid-time period-name="Saturday">2026-12-26T06:00:00-08:00</start-valid-time>
@@ -45,7 +45,7 @@
 
   <time-layout time-coordinate="local" summarization="12hourly">
     <layout-key>k-p24h-n7-1</layout-key>
-      <start-valid-time period-name="Tonight">2026-12-24T20:00:00-08:00</start-valid-time>
+      <start-valid-time period-name="Overnight">2026-12-25T05:00:00-08:00</start-valid-time>
       <start-valid-time period-name="Friday Night">2026-12-25T18:00:00-08:00</start-valid-time>
       <start-valid-time period-name="Saturday Night">2026-12-26T18:00:00-08:00</start-valid-time>
       <start-valid-time period-name="Sunday Night">2026-12-27T18:00:00-08:00</start-valid-time>
@@ -73,21 +73,21 @@
         <value>43</value>
         <value>44</value>
         <value>46</value>
-        <value>48</value>
         <value>49</value>
-        <value>49</value>
-        <value>51</value>
+        <value>50</value>
+        <value>50</value>
+        <value>52</value>
     </temperature>
 
     <temperature type="maximum" units="Fahrenheit" time-layout="k-p24h-n7-2">
       <name>Daily Maximum Temperature</name>
         <value>65</value>
         <value>70</value>
-        <value>75</value>
+        <value>74</value>
         <value>73</value>
         <value>65</value>
         <value>65</value>
-        <value>67</value>
+        <value>66</value>
     </temperature>
 
     <probability-of-precipitation  type="12 hour" units="percent" time-layout="k-p12h-n14-1">
@@ -119,10 +119,10 @@
         <weather-conditions weather-summary="Mostly Clear"/>
         <weather-conditions weather-summary="Mostly Sunny"/>
         <weather-conditions weather-summary="Chance Showers"/>
+        <weather-conditions weather-summary="Showers Likely"/>
         <weather-conditions weather-summary="Chance Showers"/>
-        <weather-conditions weather-summary="Slight Chance Showers"/>
-        <weather-conditions weather-summary="Slight Chance Showers"/>
         <weather-conditions weather-summary="Chance Showers"/>
+        <weather-conditions weather-summary="Showers Likely"/>
         <weather-conditions weather-summary="Showers Likely"/>
     </weather>
 
@@ -154,20 +154,20 @@
 
     <wordedForecast time-layout="k-p12h-n14-1" dataSource="sgxNetcdf" wordGenerator="markMitchell">
       <name>Text Forecast</name>
-        <text>Mostly clear, with a low around 43. Northeast wind around 5 mph. </text>
+        <text>Mostly clear, with a low around 43. East wind around 5 mph. </text>
         <text>Sunny, with a high near 65. Northeast wind 5 to 10 mph becoming northwest in the afternoon. </text>
-        <text>Mostly clear, with a low around 44. Northeast wind around 5 mph. </text>
-        <text>Sunny, with a high near 70. Light and variable wind becoming northwest 5 to 10 mph in the afternoon. </text>
+        <text>Mostly clear, with a low around 44. East wind around 5 mph. </text>
+        <text>Sunny, with a high near 70. Calm wind becoming northwest around 5 mph in the afternoon. </text>
         <text>Mostly clear, with a low around 46. Northeast wind around 5 mph. </text>
-        <text>Sunny, with a high near 75.</text>
-        <text>Mostly clear, with a low around 48.</text>
+        <text>Sunny, with a high near 74.</text>
+        <text>Mostly clear, with a low around 49.</text>
         <text>Mostly sunny, with a high near 73.</text>
-        <text>A chance of showers after 10pm.  Mostly cloudy, with a low around 49.</text>
-        <text>A chance of showers.  Partly sunny, with a high near 65.</text>
-        <text>A slight chance of showers.  Mostly cloudy, with a low around 49.</text>
-        <text>A slight chance of showers.  Mostly cloudy, with a high near 65.</text>
-        <text>A chance of showers.  Mostly cloudy, with a low around 51.</text>
-        <text>Showers likely.  Mostly cloudy, with a high near 67.</text>
+        <text>A chance of showers after 10pm.  Mostly cloudy, with a low around 50.</text>
+        <text>Showers likely, mainly after 10am.  Mostly cloudy, with a high near 65.</text>
+        <text>A chance of showers.  Mostly cloudy, with a low around 50.</text>
+        <text>A chance of showers.  Mostly cloudy, with a high near 65.</text>
+        <text>Showers likely.  Cloudy, with a low around 52.</text>
+        <text>Showers likely.  Mostly cloudy, with a high near 66.</text>
     </wordedForecast>
 
 </parameters>
@@ -179,4 +179,4 @@
       <area-description>DW5256 La Mesa, CA</area-description>
       <height datum="mean sea level" height-units="feet">646.75</height>
   </location>
-  <moreWeatherInformation applicable-location="point1">https://www.weather.gov/wrh/LocalWeather?wfo=sgx&amp;zone=CAZ050</moreWeatherInformation>  <time-layout time-coordinate="local">  <layout-key>k-p1h-n1-1</layout-key>  <start-valid-time period-name="current">2026-12-24T20:45:00</start-valid-time>  </time-layout>  <parameters applicable-location="point1">  <temperature type="apparent" units="Fahrenheit" time-layout="k-p1h-n1-1">  <value>51</value>  </temperature>  <temperature type="dew point" units="Fahrenheit" time-layout="k-p1h-n1-1">  <value>35</value>  </temperature>  <humidity type="relative" time-layout="k-p1h-n1-1">  <value>55</value>  </humidity>  <weather time-layout="k-p1h-n1-1">  <name>Weather Type, Coverage, Intensity</name>  <weather-conditions weather-summary="NA"/>  <weather-conditions>  <value>  <visibility units="statute miles">NA</visibility>  </value>  </weather-conditions>  </weather>  <conditions-icon type="forecast-NWS" time-layout="k-p1h-n1-1">  <name>Conditions Icon</name>  <icon-link>NULL</icon-link>  </conditions-icon>  <direction type="wind" units="degrees true" time-layout="k-p1h-n1-1">  <value>290</value>  </direction>  <wind-speed type="gust" units="knots" time-layout="k-p1h-n1-1">  <value>NA</value>  </wind-speed>  <wind-speed type="sustained" units="knots" time-layout="k-p1h-n1-1">  <value>NA</value>  </wind-speed>      <pressure type="barometer" units="inches of mercury" time-layout="k-p1h-n1-1">          <value>30.14</value>      </pressure>  </parameters></data></dwml>
+  <moreWeatherInformation applicable-location="point1">https://www.weather.gov/wrh/LocalWeather?wfo=sgx&amp;zone=CAZ050</moreWeatherInformation>  <time-layout time-coordinate="local">  <layout-key>k-p1h-n1-1</layout-key>  <start-valid-time period-name="current">2026-12-25T05:00:00</start-valid-time>  </time-layout>  <parameters applicable-location="point1">  <temperature type="apparent" units="Fahrenheit" time-layout="k-p1h-n1-1">  <value>44</value>  </temperature>  <temperature type="dew point" units="Fahrenheit" time-layout="k-p1h-n1-1">  <value>28</value>  </temperature>  <humidity type="relative" time-layout="k-p1h-n1-1">  <value>54</value>  </humidity>  <weather time-layout="k-p1h-n1-1">  <name>Weather Type, Coverage, Intensity</name>  <weather-conditions weather-summary="NA"/>  <weather-conditions>  <value>  <visibility units="statute miles">NA</visibility>  </value>  </weather-conditions>  </weather>  <conditions-icon type="forecast-NWS" time-layout="k-p1h-n1-1">  <name>Conditions Icon</name>  <icon-link>NULL</icon-link>  </conditions-icon>  <direction type="wind" units="degrees true" time-layout="k-p1h-n1-1">  <value>322</value>  </direction>  <wind-speed type="gust" units="knots" time-layout="k-p1h-n1-1">  <value>NA</value>  </wind-speed>  <wind-speed type="sustained" units="knots" time-layout="k-p1h-n1-1">  <value>NA</value>  </wind-speed>      <pressure type="barometer" units="inches of mercury" time-layout="k-p1h-n1-1">          <value>30.09</value>      </pressure>  </parameters></data></dwml>
