@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-25T22:32:37+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-26T04:56:27+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -350,13 +350,13 @@
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-517
-FXUS66 KSGX 252014
+934
+FXUS66 KSGX 260003
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-1214 PM PST Fri Dec 25 2026
+403 PM PST Fri Dec 25 2026
 
 .SYNOPSIS...
 
@@ -381,6 +381,9 @@ National Weather Service San Diego CA
 .DISCUSSION...FOR EXTREME SOUTHWESTERN CALIFORNIA INCLUDING ORANGE...
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
+
+
+...UPDATED AVIATION DISCUSSION...
 
 Merry Christmas! Zonal flow aloft keeps temperatures a few degrees
 below normal today while a shortwave trough passes to the north,
@@ -444,10 +447,12 @@ heavy snowfall occur.
 &&
 
 .AVIATION...
-251830Z...FEW-SCT clouds at/above 20,000 ft MSL and unrestricted vis
-through early Sat. There is a 10-20% chance of patchy low clouds
-over the coastal waters and locally into the coastal areas after 08z
-Sat. Any clouds that develop will clear by 18Z Sat.
+260000Z...FEW clouds at/above 20,000 ft MSL and unrestricted vis
+through Sat. afternoon. There is a 10-20% chance of patchy low
+clouds over the coastal waters and locally into the coastal areas
+after 08z Sat. Any clouds that develop will clear by 18Z Sat. FEW-
+SCT low clouds around 2000-3000 feet MSL will redevelop near the
+coastal TAF sites again after 00Z Sun.
 
 &&
 
@@ -470,9 +475,8 @@ for Saturday. On Sunday, surf heights will be closer to 4-7 feet
 with sets to 8-9 feet in San Diego County and 3-6 ft with sets to 7
 ft in Orange County. High tides above 6 ft Saturday and Sunday with
 the increasing surf will continue the risk of minor coastal flooding
-through the weekend. A Coastal Flood Advisory takes place of the
-warning at 3 PM this afternoon, in effect until 2 PM Sunday
-afternoon.
+through the weekend. Further details can be found in a Coastal Flood
+Advisory, which is in effect until 2 PM Sunday afternoon.
 
 A very active period of increased surf is expected next week. As
 early as Tuesday, a 6-8 ft swell with a period of 14-15 second from
@@ -484,13 +488,16 @@ high surf and never turn your back to the ocean.
 
 &&
 
-.SGX WATCHES/WARNINGS/ADVISORIES...
-CA...Coastal Flood Warning until 3 PM PST this afternoon for Orange
-     County Coastal Areas-San Diego County Coastal Areas.
+.SKYWARN...
+Skywarn activation is not requested. However weather spotters are
+encouraged to report significant weather conditions.
 
-     Coastal Flood Advisory from 3 PM this afternoon to 2 PM PST
-     Sunday for Orange County Coastal Areas-San Diego County
-     Coastal Areas.
+
+&&
+
+.SGX WATCHES/WARNINGS/ADVISORIES...
+CA...Coastal Flood Advisory until 2 PM PST Sunday for Orange County
+     Coastal Areas-San Diego County Coastal Areas.
 
      High Surf Advisory from 4 AM Sunday to 4 PM PST Thursday for San
      Diego County Coastal Areas.
@@ -502,7 +509,7 @@ PZ...None.
 $$
 
 PUBLIC...Zuber
-AVIATION/MARINE/BEACHES...CO
+AVIATION/MARINE/BEACHES...99
 
 
 </pre>
