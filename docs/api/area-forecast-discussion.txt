@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-27T12:47:08+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-27T21:56:20+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -348,26 +348,29 @@
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-368
-FXUS66 KSGX 271045
+720
+FXUS66 KSGX 272140
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-245 AM PST Sun Dec 27 2026
+140 PM PST Sun Dec 27 2026
 
 .SYNOPSIS...
 
  KEY MESSAGES
 
- - Warming today and Monday with weak Santa Ana Winds.
+ - Warmer today and Monday with weak Santa Ana Winds.
 
- - High surf will impact beaches, especially west- facing beaches,
-   today through much of next week.
+ - High surf will impact beaches, especially west-facing beaches,
+   this week and into the weekend.
 
- - Light precipitation is expected late Monday into Tuesday with
-   much heavier precipitation and periods of strong winds centered
-   around New Year`s Eve and New Year`s Day.
+ - Light precipitation is expected late Monday into Tuesday and up
+   to an inch of snowfall in elevations above 6500 feet.
+
+ - A winter storm arriving around New Years Eve will bring heavy
+   rain, snowfall, and strong winds to nearly all locations into
+   Saturday.
 
 &&
 
@@ -375,125 +378,159 @@ National Weather Service San Diego CA
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
 
-Patchy low clouds are drifting south over the coastal waters this
-morning, otherwise skies are clear. Surface pressure gradients are
-weakly offshore, currently around -1.5 SAN-DAG and -2.0 SAN-TPH,
-resulting in light winds. Gradients and winds are forecast to
-increase through the morning and continue into Monday with local
-gusts around 25-35 mph in the wind-prone passes, canyons, and
-coastal mountain slopes. A weak upper level ridge moving in from
-the west combined with the weak offshore flow will bring more
-warming today with highs around 5-10 degrees above normal west of
-the mountains, and up to 5 degrees above normal elsewhere. For the
-most part highs will be in the low to mid 70s, locally nearing 80,
-in the coastal areas and valleys, low 50s to low 60s in the
-mountains, upper 60s to low 60s in the high desert, and low 70s in
-the low desert. A large upper level trough will begin to move in
-on Monday with onshore flow returning by the afternoon, bringing a
-few degrees of cooling across the region.
+Quiet weather today with satellite placing a weak upper level ridge
+over the area, keeping temperatures above normal with highs
+generally in the 70s. Offshore/Santa Ana winds return as the
+pressure gradient increases this afternoon, and winds will gust up
+to 35-40 mph along the coastal mountain slopes into Monday morning.
+One final day of warm weather is in store for Monday afternoon as
+the ridge begins to slide east, and a large upper level trough
+pushes its way in.
 
-This trough is forecast to move through Monday night into Tuesday
-morning, bringing light precipitation mainly for the mountains
-westward and breezy southwest to west winds in the mountains and
-deserts. In terms of precipitation, NBM chances of at least 0.10"
-from 4 PM Monday through 4 PM Tuesday are around 55-65% for the
-coastal areas and valleys, 60-85% in the mountains, 10-25% in the
-high desert, and 0-20% in the low desert. Chances of at least
-0.25" range from 25-45% for the coastal areas and valleys, highest
-north, 35-65% in the mountains, highest west of the Cajon Pass,
-and 0-10% in the deserts. Current official forecast has 0.10-0.25"
-for the coasts and valleys, 0.15-0.35" in the mountains with local
-amounts near 0.50", and 0.10" or less in the deserts. Snow levels
-will be near 6,500-7,000 ft with accumulations generally less than
-1 inch.
+Accompanying the trough will be brief but moderate rainfall and
+gusty onshore winds beginning Monday night and running through
+Tuesday, with heaviest rain and strongest winds likely early
+Tuesday morning. This system looks to move through quickly, so any
+rain showers, even if heavy, will not be around long enough to
+produce major impacts. Orographic lift or limited instability may
+bring showers with rain rates 0.30"/hr or locally higher, although
+again the movement of these showers will be quick. Still, colder
+temperatures combining with the precipitation could be enough to
+bring anywhere from a trace to an inch for elevations above 6000
+feet. Lower elevations and into the coastal basin and valleys,
+rain totals likely 0.25" or less Monday through Tuesday. Low
+deserts are unlikely to see more than 0.01" with this first system
+with up to 0.02-0.10" for the High Desert.
 
-Unsettled weather will continue into Wednesday as another short
-wave moves through the mean flow and into Central CA. Some
-scattered light showers are possible into Wednesday morning, with
-more moderate precipitation beginning to spread into northern
-Orange County to the San Gabriel Mountains and western San
-Bernardino Mountains Wednesday afternoon/evening.
+As this trough departs late Tuesday, zonal flow aloft will settle
+over the region keeping temperatures mild but cooler than normal. A
+weak shortwave embedded in the flow moves across Wednesday
+morning, which could bring some regional showers as early as
+sunrise on Wednesday. The LA region is substantially more likely
+to see wetting rain than those in San Diego County Wed morning
+with a moisture plume aligned more over Central CA. By Wednesday
+afternoon, as moisture filters south, some moderate rain rates up
+to 0.40"/hr or higher possible for the mountains, northern IE,
+and Orange County. Elsewhere, generally rain rates of less than
+0.10"/hr. Wednesday will mostly be an on-and-off rain day for the
+majority of the region, and totals could range from 0.25-0.60"
+for the northern areas (0.05-0.25" for the High Desert) while
+further south likely not to exceed 0.25" and some spots remaining
+dry completely.
 
-The upper trough amplifies and begins to shift eastward Thursday
-into Friday, allow the Atmospheric River to spread into Southern
-CA. There is still a bit of spread regarding the timing of this
-system. The faster solutions (around 38% of the ensemble space)
-bring heavier precipitation to Orange County into the San
-Bernardino Mountains as early as Thursday morning, while the
-slowest solutions (around 42% of the ensemble space) lean towards
-early Friday morning. Both the EPS and GEFS are forecasting a
-fairly long-duration (~48 hr) AR in So Cal, with ensemble mean
-Integrated Vapor Transport (IVT) around 300-400 kg/m/s, so we are
-likely in for a couple of days of moderate to heavy precipitation.
-For the 48 hr period from 4 AM Thu to 4 AM Sat, NBM has a 100%
-chance of at least 1" of rain for the coast to the desert mountain
-slopes, and a 50-80% chance across the deserts. Chances of 3" or
-more range from 40-80% for the coasts and valleys (lowest south),
-60-90% in the mountains, and around 20% near the desert foothills,
-dropping off to 0% further into the deserts. Chances of 5" or
-more are around 5-15% for Orange County into the Inland Empire
-and far northern San Diego County, and 35-55% along the south
-slopes of the San Bernardino Mountains. As we typically see with
-ARs, the snow level will be around 7,000-8,000 ft initially,
-falling to around 6,000 ft as the trough approaches (timing still
-uncertain) and as low as 4,000 ft with the trough passage. Storm
-total snowfall at the resort levels could easily surpass an foot
-(65% chance). If you plan on being in the mountains for New
-Year`s, you may want to adjust travel plans to avoid driving in
-the heaviest rain and snow, and make sure you have plenty of
-supplies.
+A deep upper level low will shift towards the PacNW and push through
+much colder air Thursday and Friday, along with the moisture
+pivoting southward into SoCal. This movement will be the start of
+more significant impacts for SoCal, including heavy rain/flood
+potential, heavy snowfall, and strong, potentially damaging winds.
+Confidence remains low in the exact movement of the broader system,
+which will impact timing of the rain/snow/wind, but general
+consensus is that rain will become heavier on Thursday, with
+better moisture moving into San Diego sometime Thursday night or
+early Friday. To the north, heavy rain with significant impacts
+will begin as early as Thursday morning, but could also begin as
+late as Friday morning, still quite dependent on the upper level
+pattern. Scattered thunderstorms may accompany this system on
+Thursday and Friday with weak to moderate instability over the
+area. Outside of inland impacts, gusty winds over the water and
+increasing swell will impact both beach communities and visitors,
+as well as mariners. Further information on the marine and beach
+impacts can be found in the associated discussion sections below.
 
-In addition to the precipitation, gusty winds are
-expected in the mountains and deserts Thursday through Saturday,
-and over the coastal areas and valleys sometime Thursday into
-Friday ahead of and just behind the cold front. Both the GFS and
-EC have south-southwesterly 50 kt winds at 850 mb, which could
-translate to strong surface winds west of the mountains,
-especially with any convection, not to mention the added boost to
-orographic precipitation on the coastal mountain slopes.
+For the New Years Storm
 
+   What we know:
+This system will bring very heavy rainfall and snowfall to our
+region, with anywhere from 2-8 inches of rain for the coastal
+basin, valleys, inland areas, and coastal foothills and up to 1-3
+inches of rain for the deserts. Where snowfall doesn`t occur in
+the mountains, rain totals may be as low as 3 inches or as high as
+8-10. With colder air on the backside of the system, very heavy
+snowfall will be possible for higher elevations, generally above
+6000-6500ft.
+
+
+    What we don`t know:
+Timing. When the heaviest rainfall will arrive for each area.
+Rainfall and snowfall totals, as the range remains large without
+confidence in the broader pattern. Exact snow levels and when the
+lower snow levels (sub 6000 feet) might occur, which will need to
+time up with some of the heavier precipitation to bring heavy
+snow. The timing of the colder air can result in snowfall
+accumulation amounts being off by multiple feet, so it is
+imperative to have the confidence in timing of this.
+
+
+    The bigger picture/how to prepare:
+While details remain sparse this far out, there is high confidence
+in at least moderate impacts for most locations around New Years
+Eve and New Years Day. If you will be in the mountains, make sure
+you have sufficient food, water, and heat should you be stuck
+longer than anticipated. Avoid traveling mountain roads during the
+heaviest snow, and always carry a winter emergency kit in your
+car. For lower elevations, heavy rain can make for dangerous
+travel with limited visibility. Reconsider unnecessary travel, and
+prepare your home for the possibility of multiple inches of rain
+over the course of a few days. Gusty winds accompanying this
+system could damage property and result in some power outages.
+Heavy rains followed by winds can knock over trees with soils
+significantly saturated. Low-lying areas are likely to be
+inundated, rivers may exceed flooding thresholds and overtop
+banks depending on rainfall upstream.
+
+
+While confidence in exact details remains low, confidence is high in
+an impactful New Years storm. A Winter Storm Watch has been issued
+for the mountains Thursday into Saturday. Maintain situational
+awareness this week if you have New Years Eve or New Years Day
+plans as the forecast is likely to change drastically in the
+coming days.
 
 &&
 
 .AVIATION...
-271200Z...Mostly clear skies and VFR conditions prevails into early
-Monday. E/NE winds will develop on coastal mountain slopes and below
-passes after 14z this morning with peak gusts up to 35 kt. Localized
-areas of LLWS and weak up/downdrafts south and west of the
-mountains. Low clouds with slightly higher bases look to redevelop
-over the coastal waters again after 00z Mon, but will likely remain
-offshore.
+271730Z...Mostly clear skies and VFR conditions prevails into early
+Mon. E/NE winds with peak gusts up to 35 kt will continue through
+02Z for areas north of San Diego County and through early Mon AM for
+San Diego County. Localized areas of LLWS and weak up/downdrafts
+south and west of the mountains. Low clouds with slightly higher
+bases look to redevelop over the coastal waters again after 00z Mon,
+but will likely remain offshore.
 
 &&
 
 .MARINE...
-No hazardous marine conditions are expected through early Monday. A
-storm system will bring light to moderate rain showers in addition
+A storm system will bring light to moderate rain showers in addition
 to increased winds Monday night into Tuesday. Wind gusts in the
-outer coastal waters may reach 20-23 knots at times.
+outer coastal waters may reach 20-23 kt at times.
 
 An elevated swell arriving on Tuesday will bring seas locally near
 10 feet to the outer waters. While there looks to be a brief lull in
 wave heights on Wednesday afternoon, another large swell arrives
 Wednesday night into Thursday. Additionally, strong southwesterly
-gusts of 20-30 kts look to pick up across the waters Wednesday
+gusts of 20-30 kt look to pick up across the waters Wednesday
 afternoon. Even stronger gusts are possible on Thursday, with a 50-
 70% chance of gale force winds. The combination of the large swell
 and winds will lead to high/steep seas of 8-14 feet. This activity
 of high/steep seas and strong gusts/near gales will likely persist
 through the end of the week as another large swell looks to arrive.
 
+We`re monitoring the potential for thunderstorms and waterspouts
+Thursday onward. There still remains uncertainty in the forecast,
+particularly surrounding timing of when thunderstorms/waterspouts
+are most likely. Please continue to monitor the forecast in the
+coming days for the latest information.
+
 &&
 
 .BEACHES...
-An elevated swell arrived yesterday, bringing surf of generally 3-5
-feet. A reinforcing swell (~290 degrees, 4-5 ft at 14-16 sec) builds
-today into Monday. Surf heights today will be closer to 4-7 feet
-with sets to 8-9 feet in San Diego County and 3-6 ft with sets to 7
-ft in Orange County. High tides above 6 ft this morning combined
-with the elevated/high surf will continue the risk of minor coastal
-flooding. Further details can be found in a Coastal Flood Advisory,
-which is in effect until 2 PM this afternoon.
+A moderate period northwest swell (~290 degrees, 4-5 ft at 14-16
+sec) will build today into Monday, bringing surf of 4-7 feet with
+sets to 8-9 feet in San Diego County and 3-6 ft with sets to 7 ft in
+Orange County. High tides above 6 ft this morning combined with the
+elevated/high surf will continue the risk of minor coastal flooding.
+Further details can be found in a Coastal Flood Advisory, which is
+in effect until 2 PM this afternoon.
 
 A very active period of increased surf is expected this week. As
 early as Tuesday, a 6-8 ft swell with a period of 14-15 seconds from
@@ -505,19 +542,18 @@ high/dangerous surf in place through the end of the week. Strong rip
 currents and hazardous swimming conditions expected. Stay off of
 rocks and jetties during periods of high surf and never turn your
 back to the ocean. A High Surf Advisory is in effect for San Diego
-County beaches from this afternoon through Thursday afternoon, with
-a High Surf Advisory now in effect for Orange County beaches Tuesday
-morning through Thursday afternoon.
+County beaches through Thursday afternoon, with a High Surf Advisory
+now in effect for Orange County beaches Tuesday morning through
+Thursday afternoon.
 
 Another large, long period swell looks to arrive towards the end of
 the week.
 
-&&
-
-.SKYWARN...
-Skywarn activation is not requested. However weather spotters are
-encouraged to report significant weather conditions.
-
+We`re monitoring the potential for thunderstorms from Thursday
+onward. There still remains uncertainty in the forecast,
+particularly surrounding timing of when thunderstorms are most
+likely. Please continue to monitor the forecast in the coming days
+for the latest information.
 
 &&
 
@@ -525,8 +561,15 @@ encouraged to report significant weather conditions.
 CA...Coastal Flood Advisory until 2 PM PST this afternoon for Orange
      County Coastal Areas-San Diego County Coastal Areas.
 
-     High Surf Advisory from 4 AM early this morning to 4 PM PST
-     Thursday for San Diego County Coastal Areas.
+     High Surf Advisory until 4 PM PST Thursday for San Diego County
+     Coastal Areas.
+
+     Winter Storm Watch from Thursday afternoon through Saturday
+     morning for Riverside County Mountains-San Bernardino
+     County Mountains.
+
+     Winter Storm Watch from Friday afternoon through Saturday
+     afternoon for San Diego County Mountains.
 
      High Surf Advisory from 10 AM Tuesday to 4 PM PST Thursday for
      Orange County Coastal Areas.
@@ -537,8 +580,8 @@ PZ...None.
 
 $$
 
-PUBLIC...SS
-AVIATION/MARINE/BEACHES...Munyan
+PUBLIC...Zuber
+AVIATION/MARINE/BEACHES...CO
 
 
 </pre>
