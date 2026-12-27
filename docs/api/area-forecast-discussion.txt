@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-26T21:29:01+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-27T04:44:26+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -347,18 +347,16 @@
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=41&glossary=0">41</a> 
                             
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=42&glossary=0">42</a> 
-                            
-<a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=43&glossary=0">43</a> 
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-509
-FXUS66 KSGX 262102
+716
+FXUS66 KSGX 270001
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-102 PM PST Sat Dec 26 2026
+401 PM PST Sat Dec 26 2026
 
 .SYNOPSIS...
 
@@ -380,6 +378,9 @@ National Weather Service San Diego CA
 .DISCUSSION...FOR EXTREME SOUTHWESTERN CALIFORNIA INCLUDING ORANGE...
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
+
+
+...UPDATED AVIATION DISCUSSION...
 
 No major changes from the previous forecast package. Temperatures
 across the region by 10 am were already warmer than the peak
@@ -442,18 +443,21 @@ week, with New Years Day likely to feature the heaviest rainfall.
 &&
 
 .AVIATION...
-261800Z...Mostly clear skies with VFR conditions will prevail today.
+270000Z...Mostly clear skies with VFR conditions will prevail, with
 FEW-SCT low clouds around 2000-3000 feet MSL will redevelop over the
-California Bight after 00z Sunday, but chances for CIGs at any of
-the coastal TAF sites remains low, around 10%. E/NE winds will
+California Bight throughout the evening, but chances for CIGs at any
+of the coastal TAF sites remains low, around 10%. E/NE winds will
 develop on coastal mountain slopes and below passes after 14Z Sun
 with peak gusts up to 35 kt. Localized areas of LLWS and weak UP/DWN
-drafts over and west of the mountains.
+drafts over and west of the mountains. Low clouds with slightly
+higher bases will redevelop over the coastal waters again after 00Z
+Mon, but may remain offshore will lesser chances of going BKN at the
+coastal sites due to better offshore flow tomorrow night.
 
 &&
 
 .MARINE...
-No hazardous marine conditions are expected through Sunday.
+No hazardous marine conditions are expected through tomorrow.
 Localized wind gusts of 20-23 kts are possible in the outer waters
 Monday night into Tuesday morning.
 
@@ -470,30 +474,10 @@ of the week.
 
 &&
 
-.BEACHES...
-A NW swell (290 degrees, 3-4 ft at 13-16) has arrived early this
-morning, with a reinforcing swell (~290 degrees, 4-5 ft at 14-16
-sec) expected for Sunday into Monday. These swells will increase
-surf today to 3-6 ft with sets to 7 ft, highest on west-facing
-beaches. On Sunday, surf heights will be closer to 4-7 feet with
-sets to 8-9 feet in San Diego County and 3-6 ft with sets to 7 ft in
-Orange County. High tides above 6 ft this morning and Sunday morning
-combined with the elevated/high surf will continue the risk of minor
-coastal flooding through the weekend. Further details can be found
-in a Coastal Flood Advisory, which is in effect until 2 PM Sunday
-afternoon.
+.SKYWARN...
+Skywarn activation is not requested. However weather spotters are
+encouraged to report significant weather conditions.
 
-A very active period of increased surf is expected next week. As
-early as Tuesday, a 6-8 ft swell with a period of 14-16 seconds from
-270-290 degrees will generate 7-10 ft(potentially higher at times)
-surf, highest on west-facing beaches. While there may be a brief
-lull in surf activity Wednesday afternoon, another large, long
-period swell looks to arrive Wednesday into Thursday, keeping
-high/dangerous surf in place through the end of the week. Strong rip
-currents and hazardous swimming conditions expected. Stay off of
-rocks and jetties during periods of high surf and never turn your
-back to the ocean. A High Surf Advisory is in effect for San Diego
-County beaches from Sunday afternoon through Thursday afternoon.
 
 &&
 
@@ -511,7 +495,7 @@ PZ...None.
 $$
 
 PUBLIC...Zuber
-AVIATION/MARINE/BEACHES...CO
+AVIATION/MARINE...Stewey
 
 
 </pre>
