@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-27T21:56:20+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-28T05:00:33+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -345,16 +345,18 @@
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=40&glossary=0">40</a> 
                             
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=41&glossary=0">41</a> 
+                            
+<a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=42&glossary=0">42</a> 
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-720
-FXUS66 KSGX 272140
+107
+FXUS66 KSGX 280224
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-140 PM PST Sun Dec 27 2026
+624 PM PST Sun Dec 27 2026
 
 .SYNOPSIS...
 
@@ -377,6 +379,8 @@ National Weather Service San Diego CA
 .DISCUSSION...FOR EXTREME SOUTHWESTERN CALIFORNIA INCLUDING ORANGE...
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
+
+...UPDATED AVIATION DISCUSSION...
 
 Quiet weather today with satellite placing a weak upper level ridge
 over the area, keeping temperatures above normal with highs
@@ -489,13 +493,14 @@ coming days.
 &&
 
 .AVIATION...
-271730Z...Mostly clear skies and VFR conditions prevails into early
+280000Z...Mostly clear skies and VFR conditions prevails into early
 Mon. E/NE winds with peak gusts up to 35 kt will continue through
 02Z for areas north of San Diego County and through early Mon AM for
 San Diego County. Localized areas of LLWS and weak up/downdrafts
-south and west of the mountains. Low clouds with slightly higher
-bases look to redevelop over the coastal waters again after 00z Mon,
-but will likely remain offshore.
+south and west of the mountains. Low clouds with bases around 2500-
+3500 feet MSL will begin to fill in after 20Z Mon. with CIGs
+possibly going BKN-OVC after 00Z Tue. (20-30% chance) at KSAN, with
+VCSH arriving at the tail end of their 30-hour forecast period.
 
 &&
 
@@ -557,11 +562,15 @@ for the latest information.
 
 &&
 
-.SGX WATCHES/WARNINGS/ADVISORIES...
-CA...Coastal Flood Advisory until 2 PM PST this afternoon for Orange
-     County Coastal Areas-San Diego County Coastal Areas.
+.SKYWARN...
+Skywarn activation is not requested. However weather spotters are
+encouraged to report significant weather conditions.
 
-     High Surf Advisory until 4 PM PST Thursday for San Diego County
+
+&&
+
+.SGX WATCHES/WARNINGS/ADVISORIES...
+CA...High Surf Advisory until 4 PM PST Thursday for San Diego County
      Coastal Areas.
 
      Winter Storm Watch from Thursday afternoon through Saturday
@@ -581,7 +590,7 @@ PZ...None.
 $$
 
 PUBLIC...Zuber
-AVIATION/MARINE/BEACHES...CO
+AVIATION/MARINE/BEACHES...Stewey
 
 
 </pre>
