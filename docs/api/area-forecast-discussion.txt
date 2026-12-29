@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-29T14:40:22+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-29T23:11:55+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -131,10 +131,10 @@
                                     <a href="https://www.weather.gov/wrn/wea">Wireless Emergency Alerts</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
+                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
+                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
                                 </li>
                                                             <li>
                                     <a href="https://www.weather.gov/coop/">Cooperative Observers</a>
@@ -350,32 +350,33 @@
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-708
-FXUS66 KSGX 291040
+149
+FXUS66 KSGX 292234
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-240 AM PST Tue Dec 29 2026
-
-...New AVIATION, MARINE, and BEACHES...
+234 PM PST Tue Dec 29 2026
 
 .SYNOPSIS...
 
  KEY MESSAGES
 
  - High surf will impact beaches, especially west-facing beaches,
-   this week and into the weekend.
+   every day into the weekend. Thunderstorms possible over the
+   waters and at the beaches with a potential waterspout threat
+   for Friday.
 
- - Showers will decrease this morning, then gradually increase in
-   coverage and amounts for Wednesday and Thursday, mainly north
-   of San Diego County.
+ - A strong low pressure system and strengthening atmospheric
+   river will bring widespread heavy precipitation for Thursday
+   into Saturday morning. Widespread heavy rain, and heavy snow
+   expected for the mountains, mostly above 6500 feet. Chance of
+   thunderstorms, especially on Friday.
 
- - A strong low pressure system and strengthening atmospheric river
-   will bring widespread heavy precipitation for Friday into Friday
-   night along with strong south winds for the coastal waters into
-   coastal areas on Friday along with a chance of thunderstorms with
-   damaging wind gusts.
+- The low pressure system will bring very gusty south to southwest
+  winds, with gusts over the waters and along the coast anywhere
+  from 30-50 mph and up to 60-65 mph. These winds, along with
+  saturated soils, could lead to significant damage.
 
 &&
 
@@ -383,80 +384,91 @@ National Weather Service San Diego CA
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
 
-.SHORT TERM (Today through Thursday)...
-Showers along and ahead of a weak cold front will mostly clear the
-coast of southwestern California by around 6 AM this morning
-moving into the mountains of Riverside and San Diego Counties this
-morning. Widely scattered light showers are possible for this
-afternoon for the coast to the mountains. Through this afternoon
-from the coast to the mountains around 0.25 inch of rainfall is
-expected, locally to around 0.50 inch.
+Radar shows lingering light showers along the coastline, and on-and-
+off light rain may continue into Wednesday. A large upper level low
+and associated atmospheric river that has been the talk of the town
+will begin to move into our region late Wednesday, with some light
+to moderate rain showers beginning across the north. Pre-frontal
+showers will move through early Thursday, potentially bringing
+moderate rain rates for Orange and San Bernardino Counties, highest
+confidence for the mountains. While any heavier precipitation for
+Thursday is expected to be in the areas north of San Diego for
+Thursday morning, some moderate showers are not out of the question
+for San Diego during the day on Thursday. Snow levels during this
+timeframe will likely be above 7500 ft, potentially above 8000 ft,
+so any snowfall will be confined to the highest terrain on Thursday.
 
-For tonight through Thursday, showers will gradually increase in
-coverage and amounts, mainly north of San Diego County. For
-tonight through Thursday, southwestern California will be in the
-warm sector as a strong Pacific storm moves toward the California
-coast. Nights will be warmer with snow levels rising above 7000
-feet for tonight and Wednesday and above 8000 feet for Wednesday
-night through Thursday night.
+Heading into Thursday night and Friday, the low swings south and
+into California, with the heaviest precipitation and moisture plume
+shifting southward and centered over our area. Soundings indicate a
+severe weather potential, with ample instability and bulk shear
+likely to bring strong, damaging winds and lightning for Friday. A
+tornado or waterspout cannot be ruled out, but damaging winds
+will be possible in any thunderstorm. Significant marine and beach
+impacts will accompany this system, with more information in the
+associated discussions below. While this AR will bring widespread
+0.50-1.00"/hr rates, up to 1-1.5"/hr in the mountains, there may
+be even high rates in any thunderstorm. These higher rain rates
+are being influenced a bit by warmer sea surface temperatures,
+which are currently running around 10 degrees above normal.
+Rainfall totals Thursday into Saturday could be anywhere from 3-7
+inches for coastal basins, valleys, and mountain foothills, 1-4
+inches for the deserts, and 5-11 inches for the
+mountains/favorable mountain slopes with south to southwesterly
+flow. The entire region is under at least a slight risk (2/4
+level) for excessive rainfall for Friday, January 1st and a
+moderate risk (3/4 level) for the mountains and areas west of the
+mountains, including the coast. Prepare now for heavy rainfall and
+difficult to impossible travel conditions depending on where you
+are, some mud and debris slides along the mountain foothills,
+downed trees, downed powerlines, and some closed roads. If you
+encounter flooded roads, do NOT attempt to drive through them!
+Turn around, don`t drown. Low visibility, especially in heavy
+rain, will create an additional hazard on Friday. If you can,
+avoid travel during the heaviest rainfall on Friday. If you must
+travel, allow extra time on the road and leave plenty of room
+between you and the car in front. Gusty and very strong winds, low
+visibility, and heavy rain can be expected for much of the day on
+Friday.
 
-&&
+Colder air will begin to filter in Thursday night into Friday with
+snow levels falling closer to 7500 feet by early Friday. Rainfall
+for elevations below 7500 feet on Friday. This remains the hardest
+point of the forecast to nail out - when the snow will begin and how
+heavy it will be/colder air matching up with the heavier
+precipitation. The colder air aloft really seems to pivot into
+the area later on Friday, and snow levels will quickly fall to
+around 5000 feet by Saturday morning. This will also be when the
+heaviest rain is coming to an end for the northern areas, and the
+moisture plume will be more into San Diego County. Because of
+this, snowfall totals for the San Bernardino Mountains and
+Riverside County Mountains remains very uncertain, but 10 to 20
+inches above 6000 to 6500 feet and 2 to 6 feet above 8000 feet
+possible.
 
-.LONG TERM (Friday through Monday)...
-A strong Pacific low pressure system will bring widespread heavy
-precipitation to southwestern California Friday into Friday
-evening with showers continuing for late Friday night through
-Saturday. For tonight through Saturday, for Orange and
-southwestern San Bernardino Counties rainfall and liquid-
-equivalent above the snow level could range from 5 to 6 inches
-for the Orange County coastal plain to 8 to 12 inches in the San
-Bernardino County mountains with 3 to 4 inches for the Apple and
-Lucerne Valleys. For San Diego County, amounts will range from 5
-to 5.5 inches over northern portions of the county from the coast
-to the mountains to around 4 inches over southern San Diego County
-with 1 to 2 inches for the lower deserts. January could be the
-second consecutive month where portions of San Diego County exceed
-their average precipitation for the month on the first day of the
-month.
-
-Strong south winds will develop ahead of this system for late
-Thursday night into Friday with gale force winds over the coastal
-waters and gusts to 40 to 50 mph for land areas near the coast.
-As cold air aloft moves across the record-warm coastal waters,
-currently running around 10 degrees F above the long-term average
-for this time of the year, thunderstorms will develop over the
-coastal waters and move into coastal areas. In addition to heavy
-rainfall and lightning, the thunderstorms could produce hail and
-isolated waterspouts over the coastal water and isolated tornadoes
-over the coastal areas. Stronger winds aloft could mix down with
-damaging thunderstorm wind gusts to 60 to 65 mph for coastal
-areas.
-
-Chances for showers will be lowest on Sunday, then increase on
-Monday as a weaker low pressure system moves inland through
-southern California
+Prepare for minor to major impacts with this atmospheric river, and
+plan now for your NYE. Avoid travel if possible on Friday. Very
+gusty winds will accompany the heavy rain. The low will begin to
+move out late Saturday with most precipitation coming to an end.
+Zonal flow on the backside of the main low should allow for some
+drier weather on Sunday before the potential for some additional
+rainfall with another system early next week.
 
 &&
 
 .AVIATION...
-291200Z...Periods of -SHRA/SHRA are moving through the coastal basin
-this morning. These showers are bringing brief VIS reductions down
-to 3-4 SM along with CIGs of 2000-3000ft. Outside of any showers,
-clouds are FEW-SCT between 2500-3500ft, with a BKN-OVC layer around
-5000ft MSL. Shower activity will greatly decrease from west to east
-between 14-18z Tuesday. Thereafter, stay post-frontal showers remain
-possible through the remainder of the TAF forecast period. Similar
-to this morning`s activity, a shower may briefly bring an MVFR CIG
-and VIS 4-6 SM.
+291830Z...This morning, mainly VCSH through the coastal basin. ISO-
+SCT -SHRA continue throughout the region, becoming a more organized
+band of -SHRA/-RA between 09-18z Wed from west to east. SCT-BKN
+bases generally between 3-6 kft, lowering briefly to 1500-2500 feet
+MSL (and vis 4-6SM) vcnty SHRA.
+
+Otherwise, gusty west winds gusting 25-40 kts near mountain ridges
+and desert slopes.
 
 &&
 
 .MARINE...
-Light to moderate rain showers are moving through the coastal waters
-this morning, but should move fully ashore by 4-6 AM. Aided by
-this50 shower activity, wind gusts in the outer coastal waters may
-reach 20-23 kt at times.
-
 An elevated swell arriving today will bring combined seas locally 9-
 10 feet to the outer waters south of San Clemente Island, with a
 series of similar swells persisting into Friday. Winds will
@@ -465,8 +477,8 @@ of 20-25 kts expected throughout the day. For the strong gusts (and
 locally high/choppy seas), a Small Craft Advisory is in effect from
 7 AM Wednesday until 10 AM Thursday. While winds may briefly weaken
 early Thursday, gusts ramp back up Thursday evening into Friday. By
-Thursday evening, gusts over 34 kt are likely. Gusts Thursday
-night will generally be 30-35 kts (locally higher in areas of shower
+Thursday evening, gusts over 34 kt are likely. Gusts Thursday night
+will generally be 30-35 kts (locally higher in areas of shower
 activity), but will continue to strengthen into Friday. Friday into
 early Saturday will feature the strongest winds throughout the week,
 likely exceeding 40 kts. There is even a 15% chance of storm force
@@ -515,8 +527,14 @@ for the latest information.
 &&
 
 .SGX WATCHES/WARNINGS/ADVISORIES...
-CA...High Surf Advisory until 4 PM PST Friday for San Diego County
-     Coastal Areas.
+CA...High Surf Advisory until 4 PM PST Friday for Orange County
+     Coastal Areas-San Diego County Coastal Areas.
+
+     Flood Watch from late Thursday night through Saturday morning
+     for Coachella Valley-Riverside County Mountains-San Diego
+     County Coastal Areas-San Diego County Deserts-San Diego
+     County Mountains-San Diego County Valleys-San Gorgonio Pass
+     near Banning.
 
      Flood Watch from Wednesday evening through Saturday morning for
      Orange County Coastal Areas-Orange County Inland Areas-San
@@ -531,8 +549,8 @@ CA...High Surf Advisory until 4 PM PST Friday for San Diego County
      Winter Storm Watch from Friday afternoon through Saturday
      afternoon for San Diego County Mountains.
 
-     High Surf Advisory from 10 AM this morning to 4 PM PST Friday
-     for Orange County Coastal Areas.
+     Flood Watch from late Wednesday night through Saturday morning
+     for Apple and Lucerne Valleys.
 
 PZ...Small Craft Advisory from 7 AM Wednesday to 10 AM PST Thursday
      for Coastal Waters from San Mateo Point to the Mexican
@@ -551,8 +569,8 @@ PZ...Small Craft Advisory from 7 AM Wednesday to 10 AM PST Thursday
 
 $$
 
-PUBLIC...17
-AVIATION/MARINE/BEACHES...Munyan
+PUBLIC...Zuber
+AVIATION/MARINE/BEACHES...Westerink
 
 
 </pre>
