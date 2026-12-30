@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-30T13:47:32+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-30T23:13:13+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -343,18 +343,16 @@
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=39&glossary=0">39</a> 
                             
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=40&glossary=0">40</a> 
-                            
-<a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=41&glossary=0">41</a> 
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-072
-FXUS66 KSGX 301139
+143
+FXUS66 KSGX 301748
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-339 AM PST Wed Dec 30 2026
+948 AM PST Wed Dec 30 2026
 
 .SYNOPSIS...
 
@@ -381,6 +379,9 @@ National Weather Service San Diego CA
 .DISCUSSION...FOR EXTREME SOUTHWESTERN CALIFORNIA INCLUDING ORANGE...
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
+
+
+...UPDATED AVIATION DISCUSSION...
 
 .SHORT TERM (Today through Friday)...
 An Atmospheric River will slowly strengthen through Thursday with
@@ -415,13 +416,14 @@ will have occurred this week.
 &&
 
 .AVIATION...
-301200Z...ISO-SCT -SHRA continue this morning, becoming a more
-organized band of -SHRA/-RA between 09-18Z moving from southwest to
-northeast. SCT-BKN bases generally between 3-6 kft, lowering briefly
-to 1500-2500 feet MSL (and vis 4-6SM) during SHRA. SHRA will become
-increasingly likely for the coastal TAF sites after 21Z. -SHRA
-chances will increase towards the end of the forecast period from
-north to south for TAF sites west of the mountains.
+301800Z...SCT -SHRA continuing through ~ 00Z Thu from the coastal
+slopes to the coast today.  SCT-BKN bases generally between 2500-
+4500 ft, lowering briefly to 1500-2500 feet MSL (and vis 2-4SM)
+during RA. -SHRA becomes more isolated this evening before
+increasing  in coverage from north to south 10-18Z Thu with similar
+cigs and vis to that of this morning. Increasing south winds for
+coaastal TAF sites during this time where winds may gusts 20-30 kts
+at times.
 
 Otherwise, southwest to west winds gusting 25-40 kts near mountain
 ridges and desert slopes.
@@ -485,54 +487,10 @@ for the latest information.
 
 &&
 
-.HYDROLOGY...
-An Atmospheric River directed into southern California will
-strengthen on Friday. A large low pressure system centered off the
-West Coast will continue to direct moisture and showers into
-portions of southwestern California. Through Thursday evening,
-additional rainfall for Orange and southwestern San Bernardino
-Counties will range from around 2 inches near the coast to 5 to 8
-inches for the San Bernardino County mountains. For San Diego
-County, additional rainfall for northern portions of the county
-will range from 1.5 inch near the coast to 2.5 inches for the
-mountains with around 0.50 inch of rainfall over southern portions
-of the county.
-
-For late Thursday night and Friday, a strengthening low pressure
-system to the west will bring widespread heavy precipitation for
-late Thursday night into Friday with showers continuing into
-Saturday. Additional rainfall and liquid-equivalent above the snow
-level for late Thursday night through Saturday for Orange and
-southwestern San Bernardino Counties will range from around 3.5 to
-4.5 inches near the coast to another 5 to 8 inches for the San
-Bernardino County mountains with 2.5 to 4.5 inches for the Apple
-Valley. For San Diego County from the coast to the mountains,
-rainfall will range from around 5 inches across northern portions
-of the county to 4 inches for southern portions of the county with
-1.5 to 2.5 inches in the lower deserts. Narrow cold-frontal
-rainbands on Friday afternoon could bring intense bursts of
-precipitation with 1 to 2 inches of rainfall in 20 minutes. There
-will be additional showers and a chance of thunderstorms for
-Friday night and Saturday with the focus toward the very warm
-coastal waters just off the coast into the adjacent coastal areas.
-
-Snow levels will rise above 7000 feet on Wednesday and above 8000
-feet on Thursday, then fall below 6500 feet Friday night. Around
-12-18" is possible at the resort levels with 2-3 ft at the highest
-peaks. Amounts at the 6000 ft level will be closer to 3-5 inches
-in the San Bernardino Mountains and 1-2 inches in San Diego
-County.
-
-The San Diego River at Fashion Valley and the Mojave River are
-forecast to reach minor flood stage on Friday evening, and the
-Santa Margarita River at Ysidora is forecast to reach Action Stage
-Friday afternoon.
-
-&&
-
 .SKYWARN...
 Skywarn activation is not requested. However weather spotters are
 encouraged to report significant weather conditions.
+
 
 &&
 
@@ -562,11 +520,10 @@ CA...High Surf Advisory until 4 PM PST Friday for Orange County
      Flood Watch from late tonight through Saturday morning for Apple
      and Lucerne Valleys.
 
-PZ...Small Craft Advisory from 7 AM this morning to 10 PM PST
-     Thursday for Coastal Waters from San Mateo Point to the
-     Mexican Border and out to 10 nm-Waters from San Mateo Point
-     to the Mexican Border Extending 10 to 60 nm out including
-     San Clemente Island.
+PZ...Small Craft Advisory until 10 PM PST Thursday for Coastal Waters
+     from San Mateo Point to the Mexican Border and out to 10 nm-
+     Waters from San Mateo Point to the Mexican Border Extending
+     10 to 60 nm out including San Clemente Island.
 
      Gale Watch from Thursday evening through Saturday evening for
      Coastal Waters from San Mateo Point to the Mexican Border
@@ -574,12 +531,13 @@ PZ...Small Craft Advisory from 7 AM this morning to 10 PM PST
      Border Extending 10 to 60 nm out including San Clemente
      Island.
 
+
 &&
 
 $$
 
-PUBLIC/HYDROLOGY...17
-AVIATION/MARINE/BEACHES...PG
+PUBLIC...Zuber
+AVIATION/MARINE/BEACHES...APR
 
 
 </pre>
