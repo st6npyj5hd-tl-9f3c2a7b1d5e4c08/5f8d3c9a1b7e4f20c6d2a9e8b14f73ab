@@ -90,9 +90,12 @@ The status tool does not fetch forecast bodies and always warns `metadata_only`.
 
 | Setting | Default | Rationale |
 | --- | --- | --- |
-| `WEATHER_DWML_MAX_AGE_HOURS` | 18 | Conservative warning after three nominal six-hour collection cycles |
-| `WEATHER_AFD_MAX_AGE_HOURS` | 12 | Discussion can change within a day; two nominal cycles warrants caution |
-| `WEATHER_STATUS_MAX_AGE_HOURS` | 12 | Detect likely missed collection cycles |
+| `WEATHER_DAILY_MAX_AGE_HOURS` | 6 | General forecast warning |
+| `WEATHER_HOURLY_MAX_AGE_HOURS` | 2 | Tight warning for near-term timing |
+| `WEATHER_AFD_MAX_AGE_HOURS` | 12 | Discussion issuance-age warning |
+| `WEATHER_STATUS_MAX_AGE_HOURS` | 3 | Detect likely missed hourly collection cycles |
+
+The legacy `WEATHER_DWML_MAX_AGE_HOURS` setting remains an optional fallback for both DWML thresholds; the individual settings take precedence.
 
 Settings are deployment environment variables, finite 1–168 hours. These are
 warning policies, not NWS timeliness guarantees. Adjust only with owner review.

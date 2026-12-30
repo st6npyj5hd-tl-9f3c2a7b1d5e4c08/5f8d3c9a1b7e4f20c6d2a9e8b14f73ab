@@ -30,7 +30,7 @@ Once published, files will be served from:
 
 The workflow at `.github/workflows/fetch-and-deploy.yml`:
 
-- runs every 6 hours (`0 */6 * * *`)
+- runs hourly, at minute 17 (`17 * * * *`), avoiding the top-of-hour scheduling peak
 - supports manual runs via **Actions → Fetch and publish static snapshots → Run workflow**
 - fetches all sources, updates `docs/api/*` and `docs/openapi.yaml`, and commits changes when needed
 

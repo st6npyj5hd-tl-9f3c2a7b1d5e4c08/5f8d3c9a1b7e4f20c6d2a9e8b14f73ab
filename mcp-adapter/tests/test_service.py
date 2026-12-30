@@ -218,3 +218,45 @@ async def test_normalized_output_limit(monkeypatch, service_factory):
     result = await service.call("getHourlyDwmlForecast")
     assert result.status == "error" and result.data is None
     assert result.error.code == "output_too_large"
+
+
+@pytest.mark.parametrize(
+    "tool,threshold_hours",
+    [
+        ("getDwmlForecast", 6),
+        ("getHourlyDwmlForecast", 2),
+        ("getAreaForecastDiscussion", 12),
+        ("getSnapshotStatus", 3),
+    ],
+)
+async def test_hourly_collection_default_thresholds(service_factory, tool, threshold_hours):
+    service, _ = service_factory()
+    result = await service.call(tool)
+    assert result.provenance.threshold_hours == threshold_hours
+    if tool == "getHourlyDwmlForecast":
+        assert "forecast_stale" in codes(result)
+
+
+async def test_specific_dwml_thresholds_override_legacy(monkeypatch, service_factory):
+    monkeypatch.setenv("WEATHER_DWML_MAX_AGE_HOURS", "18")
+    monkeypatch.setenv("WEATHER_DAILY_MAX_AGE_HOURS", "6")
+    monkeypatch.setenv("WEATHER_HOURLY_MAX_AGE_HOURS", "2")
+    service, _ = service_factory()
+    assert (await service.call("getDwmlForecast")).provenance.threshold_hours == 6
+    assert (await service.call("getHourlyDwmlForecast")).provenance.threshold_hours == 2
+
+
+@pytest.mark.parametrize(
+    "tool, hours, code, timestamp",
+    [
+        ("getDwmlForecast", 6, "forecast_stale", "2026-10-20T03:13:28-07:00"),
+        ("getHourlyDwmlForecast", 2, "forecast_stale", "2026-10-20T03:13:28-07:00"),
+        ("getSnapshotStatus", 3, "collection_stale", "2026-10-20T16:29:03.198307+00:00"),
+    ],
+)
+async def test_freshness_boundary(service_factory, tool, hours, code, timestamp):
+    boundary = datetime.fromisoformat(timestamp) + timedelta(hours=hours)
+    service, _ = service_factory(now=boundary)
+    assert code not in codes(await service.call(tool))
+    service, _ = service_factory(now=boundary + timedelta(seconds=1))
+    assert code in codes(await service.call(tool))

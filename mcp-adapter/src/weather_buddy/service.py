@@ -35,11 +35,16 @@ class WeatherService:
         self.transport = transport
         self.now = now or (lambda: datetime.now(timezone.utc))
         self.limiter = anyio.CapacityLimiter(8)
+        legacy_dwml = os.environ.get("WEATHER_DWML_MAX_AGE_HOURS")
         self.thresholds = {
-            "getDwmlForecast": threshold("WEATHER_DWML_MAX_AGE_HOURS", 18),
-            "getHourlyDwmlForecast": threshold("WEATHER_DWML_MAX_AGE_HOURS", 18),
+            "getDwmlForecast": threshold(
+                "WEATHER_DAILY_MAX_AGE_HOURS", 6 if legacy_dwml is None else legacy_dwml
+            ),
+            "getHourlyDwmlForecast": threshold(
+                "WEATHER_HOURLY_MAX_AGE_HOURS", 2 if legacy_dwml is None else legacy_dwml
+            ),
             "getAreaForecastDiscussion": threshold("WEATHER_AFD_MAX_AGE_HOURS", 12),
-            "getSnapshotStatus": threshold("WEATHER_STATUS_MAX_AGE_HOURS", 12),
+            "getSnapshotStatus": threshold("WEATHER_STATUS_MAX_AGE_HOURS", 3),
         }
 
     async def fetch(self, path):
