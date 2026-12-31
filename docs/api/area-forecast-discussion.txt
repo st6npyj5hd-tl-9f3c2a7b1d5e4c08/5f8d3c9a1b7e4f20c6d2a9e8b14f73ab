@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-31T15:23:08+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-31T21:55:23+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -131,10 +131,10 @@
                                     <a href="https://www.weather.gov/wrn/wea">Wireless Emergency Alerts</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
+                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
+                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
                                 </li>
                                                             <li>
                                     <a href="https://www.weather.gov/coop/">Cooperative Observers</a>
@@ -341,18 +341,16 @@
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=38&glossary=0">38</a> 
                             
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=39&glossary=0">39</a> 
-                            
-<a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=40&glossary=0">40</a> 
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-283
-FXUS66 KSGX 311207
+088
+FXUS66 KSGX 311934
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-407 AM PST Thu Dec 31 2026
+1134 AM PST Thu Dec 31 2026
 
 .SYNOPSIS...
 
@@ -381,6 +379,9 @@ National Weather Service San Diego CA
 .DISCUSSION...FOR EXTREME SOUTHWESTERN CALIFORNIA INCLUDING ORANGE...
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
+
+
+...UPDATED AVIATION/MARINE/BEACHES DISCUSSION...
 
 .SHORT TERM (Today through Saturday)...
 A low pressure system off the California coast and an Atmospheric
@@ -443,9 +444,81 @@ valleys on Wednesday.
 
 &&
 
+.AVIATION...
+311930Z...Inland Empire/OC & SBD Counties...Scattered showers will
+continue to impact the coastal basin through today, with a band of
+heavier rain moving into the Inland Empire and Orange County late
+this morning into the early afternoon. This will bring areas of -RA
+and vis 1-3 SM and breezy S/SW winds with gusts near 25 kts at
+times. Precip becomes more limited to the mountain areas after 02Z.
+Precip increases again after 08Z, with a greater chance for TSRA and
+limited visibility/IFR conditions. Strongest south winds at the
+immediate coast and desert slopes of the SBD mountains 25-35 kts,
+locally over 45 kts in any thunderstorms.
+
+San Diego County/Coachella Valley: ISO-SCT showers continuing
+through the afternoon into the night from the coast to the
+mountains, vis 3-5 SM in rain. More widespread and heavier rain
+and thunderstorms expected to push through the area by 14Z Fri and
+after 18Z in the lower deserts. MVFR to IFR conditions expected
+in any thunderstorms. Strong winds will also occur during this
+time period from the south, strongest at the coastal TAF sites
+with gusts over 30 kts at times. Local gusts over 45 kts in any
+thunderstorms. Winds weaken with gusts 20-25 kts and shift to the
+west after 22Z Fri.
+
+&&
+
+.MARINE...
+An elevated westerly swell will bring combined seas locally 9-10
+feet to the outer waters south of San Clemente Island, with a series
+of similar swells persisting into Friday. Winds continue with
+widespread and persistent gusts of 20-30 kts. For the strong gusts
+(and locally high/choppy seas), a Small Craft Advisory is in effect
+until 10 PM Thursday. Winds are expected to strengthen by this
+evening, gusts over 34 kt are likely. Gusts Thursday night will
+generally be 30-35 kts (locally higher in areas of shower activity),
+but will continue to strengthen into Friday. Friday into early
+Saturday will feature the strongest winds throughout the week,
+likely exceeding 40 kts at times. There is even a 10-15% chance of
+storm force (>47 kts) winds Friday afternoon into early Saturday.
+Winds gradually weaken Saturday afternoon into early Sunday. In
+addition to the strong winds, the arrival of a large southerly swell
+on Friday, will likely produce rough conditions with combined seas
+of 10-15+ feet, with short periods of around 8-10 seconds.
+
+Additionally, we`re monitoring the potential for thunderstorms and
+waterspouts late tonight into early Saturday associated with the
+incoming storm system. There still remains uncertainty in the
+forecast, particularly with respect to when
+thunderstorms/waterspouts are most likely. Please continue to
+monitor the forecast in the coming days for the latest information.
+
+&&
+
+.BEACHES...
+A 10-14 ft swell with a period of 8-10 seconds from 280 degrees will
+generate 8-12 ft (potentially higher at times) surf, highest on west-
+facing beaches late Friday and Saturday. All beaches will be under a
+High Surf Advisory through Saturday afternoon. Stay off of rocks and
+jetties during periods of high surf and never turn your back to the
+ocean.
+
+Additionally, tides are expected to be over 6 feet MLLW by Friday
+and Saturday morning high tides. The combination of high
+astronomical tides and high surf could bring coastal flooding.
+
+We`re monitoring the potential for thunderstorms from late tonight
+through Friday night with the best chance for storms to occur later
+on Friday morning into the afternoon, which will bring gusty winds.
+Please continue to monitor the forecast in the coming days for the
+latest information.
+
+&&
+
 .SKYWARN...
-Skywarn activation is not requested. However weather spotters are
-encouraged to report significant weather conditions.
+Skywarn activation is requested.
+
 
 &&
 
@@ -466,10 +539,11 @@ CA...Coastal Flood Advisory until 10 AM PST Saturday for Orange
      Coastal Areas-Orange County Inland Areas-San Diego County
      Coastal Areas.
 
-     Flood Watch through Saturday morning for Orange County Coastal
-     Areas-Orange County Inland Areas-San Bernardino County
-     Mountains-San Bernardino and Riverside County Valleys-The
-     Inland Empire-Santa Ana Mountains and Foothills.
+     Flood Watch through Saturday morning for Apple and Lucerne
+     Valleys-Orange County Coastal Areas-Orange County Inland
+     Areas-San Bernardino County Mountains-San Bernardino and
+     Riverside County Valleys-The Inland Empire-Santa Ana
+     Mountains and Foothills.
 
      Wind Advisory from 8 AM to 10 PM PST Friday for San Bernardino
      and Riverside County Valleys-The Inland Empire-San Diego
@@ -487,15 +561,12 @@ CA...Coastal Flood Advisory until 10 AM PST Saturday for Orange
      High Wind Warning until 1 PM PST this afternoon for Apple and
      Lucerne Valleys.
 
-     Flood Watch through Saturday morning for Apple and Lucerne
-     Valleys.
-
 PZ...Small Craft Advisory until 10 PM PST this evening for Coastal
      Waters from San Mateo Point to the Mexican Border and out
      to 10 nm-Waters from San Mateo Point to the Mexican Border
      Extending 10 to 60 nm out including San Clemente Island.
 
-     Gale Watch from this evening through late Saturday night for
+     Gale Warning from 10 PM this evening to 1 AM PST Sunday for
      Coastal Waters from San Mateo Point to the Mexican Border
      and out to 10 nm-Waters from San Mateo Point to the Mexican
      Border Extending 10 to 60 nm out including San Clemente
@@ -507,7 +578,7 @@ PZ...Small Craft Advisory until 10 PM PST this evening for Coastal
 $$
 
 PUBLIC...17
-AVIATION/MARINE/BEACHES...PG
+AVIATION/MARINE/BEACHES...APR
 
 
 </pre>
