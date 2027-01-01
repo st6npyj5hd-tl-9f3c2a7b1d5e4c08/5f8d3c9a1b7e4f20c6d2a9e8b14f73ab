@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2026-12-31T21:55:23+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2027-01-01T02:48:18+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -131,10 +131,10 @@
                                     <a href="https://www.weather.gov/wrn/wea">Wireless Emergency Alerts</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
+                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
+                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
                                 </li>
                                                             <li>
                                     <a href="https://www.weather.gov/coop/">Cooperative Observers</a>
@@ -341,28 +341,30 @@
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=38&glossary=0">38</a> 
                             
 <a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=39&glossary=0">39</a> 
+                            
+<a href="?site=SGX&issuedby=SGX&product=AFD&format=TXT&version=40&glossary=0">40</a> 
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-088
-FXUS66 KSGX 311934
+794
+FXUS66 KSGX 312323
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-1134 AM PST Thu Dec 31 2026
+323 PM PST Thu Dec 31 2026
 
 .SYNOPSIS...
 
  KEY MESSAGES
 
- - A strong low pressure system and strengthening atmospheric
-   river will bring increasing precipitation today and widespread
-   heavy precipitation for late tonight and Friday with a High
-   Risk for flash flooding from the coast to the mountains on
-   Friday. The heaviest snowfall for resort levels in the
-   mountains of San Bernardino and Riverside Counties is expected
-   for late Friday afternoon and Friday night.
+ - A strong low pressure system and atmospheric river will bring
+   increasing precipitation today and widespread heavy
+   precipitation for late tonight and Friday with a High Risk for
+   flash flooding from the coast to the mountains on Friday. The
+   heaviest snowfall for resort levels in the mountains of San
+   Bernardino and Riverside Counties is expected for late Friday
+   afternoon and Friday night.
 
  - There will be strong south winds into Friday night with the
    strongest and most widespread winds during the day on Friday.
@@ -374,6 +376,10 @@ National Weather Service San Diego CA
    through the weekend with coastal flooding around the time of
    highest tides during Friday and Saturday mornings.
 
+ - Many area rivers will be flooding Friday and Saturday. Please
+   check the latest forecast at the CNRFC website for the latest
+   river forecast.
+
 &&
 
 .DISCUSSION...FOR EXTREME SOUTHWESTERN CALIFORNIA INCLUDING ORANGE...
@@ -381,91 +387,65 @@ SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
 
 
-...UPDATED AVIATION/MARINE/BEACHES DISCUSSION...
+...UPDATED AVIATION DISCUSSION...
 
-.SHORT TERM (Today through Saturday)...
-A low pressure system off the California coast and an Atmospheric
-River will maintain the enhanced flow of moisture into southern
-California today with the most significant precipitation through
-this evening extending as far east as Orange and southwestern San
-Bernardino Counties. There has been rainfall to around 3.5 inches
-in the past 24 hours along the coastal slopes of the San
-Bernardino County mountains.
+Radar shows bands of heavy rain moving through Orange County and
+parts of Riverside and San Bernardino counties, with strong winds
+and rain rates of around 0.75"/hr. Today is playing out about as
+expected, with most of the moisture across LA County and into the
+northern IE, SB County Mountains, and Orange County, with increasing
+rain rates through this evening and tonight. Because of increasing
+confidence in higher rain rates and what has already been occurring
+in LA County, the SB County Mountains have been upgraded to High
+Risk (4/4) for excessive rainfall today to account for that evening
+and overnight concern. Rain rates increase even further across the
+north into Friday, with the main plume of moisture shifting down
+into much of the region. Max rain rates for many areas in and west
+of the mountains will be 1-1.25"/hr, but could be locally higher in
+any thunderstorms. Friday will be the most impactful day for the
+entire region. A High Risk (4/4) for excessive rainfall will be more
+widespread on Friday. Heavy rain, extremely gusty winds, low
+visibility, snow for greater than 6000 feet, and isolated
+tornado/severe risk will make travel hazardous. Even outside of
+thunderstorms, winds will be extremely high with gusts 40-50 mph
+most locations and up to 60-70 mph for the mountains. Avoid
+unnecessary travel and keep a close eye on the forecast. A region-
+wide Flood Watch is in effect.
 
-For late tonight and Friday, the Atmospheric River will strengthen
-and the low pressure system will intensify with the strongest
-winds and heaviest precipitation expected for late tonight and
-Friday with decreasing showers for late Friday night and Saturday.
-Narrow cold-frontal rain bands on Friday afternoon could bring
-intense bursts of precipitation with 1 inch of rainfall in 20
-minutes. There will be additional showers and a chance of
-thunderstorms for Friday night and Saturday with the focus toward
-the very warm coastal waters just off the coast into the adjacent
-coastal areas. Widespread strong south winds are expected on
-Friday. Winds near the coast could gust to 40 to 50 mph with
-isolated gusts to 60 mph.
+Heavy rain begins to move out late Friday from our northern areas,
+but will continue more light to moderate into Saturday morning.
+Heaviest precipitation for southern areas (SD County included)
+will be Friday and into early Saturday morning. As the moisture
+shifts south and the system moves inland, snow levels will fall
+drastically with very cold 700 mb temps. Snow levels look to fall
+to 7500 feet as early as Friday morning, with down to 6500 feet by
+the afternoon. By Friday evening, snow levels fall to 5500, and
+as low as 4500 feet Saturday morning. With this, snow
+accumulations likely over 1 foot above 6000-6500 feet, with up to
+8 feet above 8000 feet elevation. A Winter Storm Warning is in
+effect and contains more information.
 
-Through Saturday for Orange and southwestern San Bernardino
-Counties, additional rainfall and liquid-equivalent above the snow
-level will range from 4 to 5 inches along the coast to 10 to 15
-inches for the San Bernardino County mountains with 3 to 5 inches
-for the Apple Valley. For San Diego County, additional rainfall
-for the northern part of the county will range from around 5
-inches near the coast to around 7 inches in the mountains with
-around 4.5 inches over southern portions of the county with 1.5
-to 2.5 inches for the lower deserts.
-
-WPC`s High Risk area for flash flooding for 4 AM Friday to 4 AM
-Saturday has been expanded southward and now covers most areas
-from the coast to the mountains from eastern Ventura County to
-southern San Diego County. Historically, around 80 percent of
-property damage and 40 percent of fatalities from flash flooding
-have occurred in these High Risk areas.
-
-Into Friday afternoon, most snow will be limited to elevations
-above 8000 feet with several feet of snow possible on the highest
-peaks above 8500 to 9000 feet. The snow level will lower to around
-4500 to 5000 feet on Saturday with snowfall for late Friday
-afternoon through Friday night with snowfall to around 12 inches
-for the mountains in San Bernardino and Riverside Counties for
-elevations between 5500 to and 7500 feet. For San Diego County,
-snow levels will lower enough on Saturday for an inch or two of
-snow on the higher peaks above 5000 to 5500 feet.
-
-&&
-
-.LONG TERM (Sunday through Wednesday)...
-Chances for precipitation will increase for Sunday night and
-Monday as a weaker low pressure system moves inland through
-southern California. Tuesday and Wednesday will be mostly dry with
-high temperatures warming to a few to around 5 degrees above
-average, mostly in the upper 60s to mid 70s for the coast and
-valleys on Wednesday.
+After Saturday, moisture moves out with weak upper level ridging
+building in behind the low. This will allow for drier air to filter
+in and we will start to slowly warm into early next week. Additional
+rainfall will move down from the north with multiple systems, but
+the broader upper level pattern isn`t as conducive for heavy
+rainfall. As such, any additional rainfall next week will be much
+lighter with little to no impacts.
 
 &&
 
 .AVIATION...
-311930Z...Inland Empire/OC & SBD Counties...Scattered showers will
-continue to impact the coastal basin through today, with a band of
-heavier rain moving into the Inland Empire and Orange County late
-this morning into the early afternoon. This will bring areas of -RA
-and vis 1-3 SM and breezy S/SW winds with gusts near 25 kts at
-times. Precip becomes more limited to the mountain areas after 02Z.
-Precip increases again after 08Z, with a greater chance for TSRA and
-limited visibility/IFR conditions. Strongest south winds at the
-immediate coast and desert slopes of the SBD mountains 25-35 kts,
-locally over 45 kts in any thunderstorms.
+010000Z...An incoming storm system will lead to very strong winds
+along the coast, thunderstorms and widespread rain from late tonight
+through much of the day Friday.  MVFR to IFR CIGS and VIS with brief
+periods of LIFR with thunderstorms.  The strongest winds will impact
+coastal areas by early Friday morning, with gusts in excess of 35-40
+kts at KSAN and KCRQ, and in excess of 30 kts at KSNA and KONT.  The
+heaviest bands of rain are forecast to move into the eastern
+terminals by Friday afternoon with reduced CIGS and VIS.
 
-San Diego County/Coachella Valley: ISO-SCT showers continuing
-through the afternoon into the night from the coast to the
-mountains, vis 3-5 SM in rain. More widespread and heavier rain
-and thunderstorms expected to push through the area by 14Z Fri and
-after 18Z in the lower deserts. MVFR to IFR conditions expected
-in any thunderstorms. Strong winds will also occur during this
-time period from the south, strongest at the coastal TAF sites
-with gusts over 30 kts at times. Local gusts over 45 kts in any
-thunderstorms. Winds weaken with gusts 20-25 kts and shift to the
-west after 22Z Fri.
+kam
 
 &&
 
@@ -529,7 +509,7 @@ CA...Coastal Flood Advisory until 10 AM PST Saturday for Orange
      High Surf Advisory until 4 PM PST Saturday for Orange County
      Coastal Areas-San Diego County Coastal Areas.
 
-     Flood Watch from late tonight through Saturday morning for
+     Flood Watch from 2 AM PST Friday through Saturday morning for
      Coachella Valley-Riverside County Mountains-San Diego
      County Coastal Areas-San Diego County Deserts-San Diego
      County Mountains-San Diego County Valleys-San Gorgonio Pass
@@ -549,17 +529,17 @@ CA...Coastal Flood Advisory until 10 AM PST Saturday for Orange
      and Riverside County Valleys-The Inland Empire-San Diego
      County Valleys-Santa Ana Mountains and Foothills.
 
-     Wind Advisory until 1 PM PST this afternoon for San Bernardino
-     County Mountains.
+     Wind Advisory until 1 PM PST Friday for San Bernardino County
+     Mountains.
 
-     Winter Storm Warning from 4 PM Friday to 4 AM PST Saturday for
+     Winter Storm Warning from 1 PM Friday to 4 AM PST Saturday for
      Riverside County Mountains-San Bernardino County Mountains.
 
      Wind Advisory from 4 PM Friday to 2 AM PST Sunday for San Diego
      County Deserts-San Diego County Mountains.
 
-     High Wind Warning until 1 PM PST this afternoon for Apple and
-     Lucerne Valleys.
+     Wind Advisory from 10 PM this evening to 4 PM PST Friday for
+     Apple and Lucerne Valleys.
 
 PZ...Small Craft Advisory until 10 PM PST this evening for Coastal
      Waters from San Mateo Point to the Mexican Border and out
@@ -577,8 +557,8 @@ PZ...Small Craft Advisory until 10 PM PST this evening for Coastal
 
 $$
 
-PUBLIC...17
-AVIATION/MARINE/BEACHES...APR
+PUBLIC...Zuber
+AVIATION/MARINE/BEACHES...Westerink
 
 
 </pre>
