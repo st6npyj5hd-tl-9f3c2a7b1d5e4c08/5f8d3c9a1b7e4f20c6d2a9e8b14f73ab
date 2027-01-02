@@ -7,7 +7,7 @@
         <meta name="DC.title" content="National Weather Service" />
         <meta name="DC.description" content="NOAA National Weather Service" />
         <meta name="DC.creator" content="US Department of Commerce, NOAA, National Weather Service" />
-        <meta name="DC.date.created" scheme="ISO8601" content="2027-01-01T19:57:28+00:00" />
+        <meta name="DC.date.created" scheme="ISO8601" content="2027-01-02T01:14:51+00:00" />
         <meta name="DC.language" scheme="DCTERMS.RFC1766" content="EN-US" />
         <meta name="DC.keywords" content="weather" />
         <meta name="DC.publisher" content="NOAA's National Weather Service" />
@@ -131,10 +131,10 @@
                                     <a href="https://www.weather.gov/wrn/wea">Wireless Emergency Alerts</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
+                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
                                 </li>
                                                             <li>
-                                    <a href="https://www.weather.gov/owlie/publication_brochures">Brochures</a>
+                                    <a href="https://www.weather.gov/wrn/">Weather-Ready Nation</a>
                                 </li>
                                                             <li>
                                     <a href="https://www.weather.gov/coop/">Cooperative Observers</a>
@@ -346,13 +346,13 @@
                     <hr size="1" width="520" noshade="noshade" align="left" />
         </div>
         <pre class="glossaryProduct">
-276
-FXUS66 KSGX 011810
+000
+FXUS66 KSGX 020021
 AFDSGX
 
 Area Forecast Discussion
 National Weather Service San Diego CA
-1010 AM PST Fri Jan 1 2027
+421 PM PST Fri Jan 1 2027
 
 .SYNOPSIS...
 
@@ -370,11 +370,10 @@ National Weather Service San Diego CA
    Riverside Counties is expected for late this afternoon into
    tonight.
 
- - Strong south winds through tonight, strongest and most
-   widespread during the day. Thunderstorms over the coastal
-   waters and coastal areas this morning through the afternoon
-   could produce isolated waterspouts and brief weak tornadoes
-   along with damaging winds.
+ - Strong south winds through tonight, Thunderstorms over the
+   coastal waters and coastal areas this the afternoon could
+   produce isolated waterspouts and brief weak tornadoes along
+   with damaging winds.
 
  - High surf will impact beaches, especially west-facing beaches,
    through the weekend with coastal flooding around the time of
@@ -389,7 +388,8 @@ National Weather Service San Diego CA
 SAN DIEGO...WESTERN RIVERSIDE AND SOUTHWESTERN SAN BERNARDINO
 COUNTIES...
 
-Morning Update...
+
+...UPDATED AVIATION DISCUSSION...
 
 A severe thunderstorm watch is in effect for Orange County and
 San Diego County until 3 PM. Primary hazards are damaging wind
@@ -398,15 +398,15 @@ isolated tornadoes.
 
 Previous Discussion...
 
-Widespread showers continue across Orange County into the San
-Bernardino Mountains, with more isolated coverage to the south and
-east. The jet stream has brought through significant amounts of
-moisture despite the main low sitting off the PNW coast. A jet
-streak has formed off the coast, which will allow for a surface
-low to develop overnight off the coast of central California,
-deepening fairly quickly as cold air from the trough moves over
-it, setting the stage for a day of significant wind, rain and snow
-across Southern California to start the new year.
+Widespread showers continue across San Diego and Orange County
+into the San Bernardino Mountains. The jet stream has brought
+through significant amounts of moisture despite the main low
+sitting off the PNW coast. A jet streak has formed off the coast,
+which will allow for a surface low to develop overnight off the
+coast of central California, deepening fairly quickly as cold air
+from the trough moves over it, setting the stage for a day of
+significant wind, rain and snow across Southern California to
+start the new year.
 
 The entire coastal basin will be under a High Risk (4/4) for
 excessive rainfall, meaning there is high (>70%) chance of flash
@@ -437,19 +437,14 @@ will be around 8-15", with totals as high as 3-4 ft on the highest
 peaks (above 10,000 ft). Around 1-2" will fall down at the
 5500-6000 ft level.
 
-Strong southerly winds will develop later this morning as the
-upper level trough amplifies and a surface low develops over the
-CA Bight. GFS and EC are still showing 850 mb winds on the order
-of 40-55 kt ahead of the low, which could produce severe and
-damaging wind gusts (58 mph or more) in any convection that
-develops and within the cold front. Areas most at risk from these
-strong winds are the coastal waters and coastal areas, though
-severe gusts cant be ruled out in the valleys as well. Otherwise
-expect widespread gusts of 30-40 mph across much of the region,
-with gusts around 50-65 mph in the mountains and deserts,
-strongest on the desert mountain slopes and below the passes.
-Winds turn westerly behind the front tonight, remaining breezy
-through the day Saturday before weakening Saturday night.
+Areas most at risk from these strong winds are the coastal waters
+and coastal areas, though severe gusts cant be ruled out in the
+valleys as well. Otherwise expect widespread gusts of 30-40 mph
+across much of the region, with gusts around 50-65 mph in the
+mountains and deserts, strongest on the desert mountain slopes and
+below the passes. Winds turn westerly behind the front tonight,
+remaining breezy through the day Saturday before weakening
+Saturday night.
 
 We get a brief break in the weather Saturday night into Sunday
 before a pair of weak short waves bring more rounds of showers
@@ -464,40 +459,39 @@ Thursday.
 
 .AVIATION...
 
-011800Z...Heavy showers and embedded thunderstorms are impacting
-SNA/ONT/SBD presently and will reach SAN/CRQ in the next few hours.
-MVFR to IFR conditions are expected with low (10-20%) chance at any
-one terminal of LIFR in stronger thunderstorms. Very strong winds in
-excess of 40 knots are currently occurring at SNA and possible at
-all other terminals with these storms. Showers and storms will
-continue to spread inland through the afternoon to the inland TAF
-sites. Greatest thunder potential for coastal sites is through 23-
-00z for coastal sites, lasting another 1-2 hours inland. Widespread
-rain showers then prevail through the evening before winding down
-late tonight into the morning Saturday. In addition, expect several
-wind direction shifts through the next 12-18 hours as a series of
-fronts/surface troughs cross the terminals.
+020000Z...Heavy showers and embedded thunderstorms currently
+impacting all TAF sites, will continue through tomorrow morning, but
+weaken a little in intensity after 06Z Sat. MVFR to IFR conditions
+are expected with low (10-20%) chance at any one terminal of LIFR in
+stronger thunderstorms. Strong and gusty winds will gradually come
+down overnight, and then increase again tomorrow, especially at KPSP
+and KTRM. Widespread rain showers then prevail through the evening
+before winding down late tonight into the morning Saturday. In
+addition, expect several wind direction shifts through the next 12-
+18 hours as a series of fronts/surface troughs cross the terminals.
+Any remaining -SHRA after 18Z Sat. will become more isolated in
+nature and continue to dissipate towards the end of the forecast
+period from west to east.
 
 &&
 
 .MARINE...
 An elevated westerly swell will bring combined seas locally 9-10
 feet to the outer waters south of San Clemente Island, with a series
-of similar swells persisting through today. Winds continue with
-widespread and persistent gusts of 20-30 kts. Winds will continue to
-strengthen today and gusts over 34 kt are likely. Today into early
-Saturday will feature the strongest winds for this system, likely
-exceeding 40 kts at times. There is even a 10-15% chance of storm
-force (>47 kts) winds this afternoon into early Saturday. Winds
-gradually weaken Saturday afternoon into early Sunday. In addition
-to the strong winds, the arrival of a large southerly swell on
-Friday, will likely produce rough conditions with combined seas of
-10-15 feet, with short periods of around 8-10 seconds.
+of similar swells persisting through this evening. Winds continue
+with widespread and persistent gusts of 20-30 kts. Winds will
+continue to strengthen today and gusts over 34 kt are likely. Today
+into early Saturday will feature the strongest winds for this
+system, likely exceeding 40 kts at times. There is even a 10-15%
+chance of storm force (>47 kts) winds this afternoon into early
+Saturday. Winds gradually weaken Saturday afternoon into early
+Sunday. In addition to the strong winds, the arrival of a large
+southerly swell on Friday, will likely produce rough conditions with
+combined seas of 10-15 feet, with short periods of around 8-10
+seconds.
 
-Additionally, we`re monitoring the potential for thunderstorms and
-waterspouts later this morning into early Saturday, associated with
-the incoming storm system. Thunderstorms/waterspouts are most likely
-between about 10 am and 20 pm today. Please continue to monitor the
+Additionally, we`re monitoring the slight potential for
+thunderstorms into early Saturday. Please continue to monitor the
 forecast in the coming days for the latest information.
 
 &&
@@ -505,28 +499,30 @@ forecast in the coming days for the latest information.
 .BEACHES...
 A 10-14 ft swell with a period of 8-10 seconds from 280 degrees will
 generate 8-12 ft (potentially higher at times) surf, highest on west-
-facing beaches later today and Saturday. All beaches will be under a
-High Surf Advisory through Saturday afternoon. Stay off of rocks and
-jetties during periods of high surf and never turn your back to the
-ocean.
+facing beaches this evening into Saturday. All beaches will be under
+a High Surf Advisory through Saturday afternoon. Stay off of rocks
+and jetties during periods of high surf and never turn your back to
+the ocean.
 
-Additionally, high tides are expected to be over 6 feet MLLW this
-morning and Saturday morning. The combination of high astronomical
-tides and high surf could bring coastal flooding.
+Additionally, high tides are expected to be over 6 feet MLLW
+Saturday morning. The combination of high astronomical tides and
+high surf could bring coastal flooding.
 
-We`re monitoring the potential for thunderstorms from later this
-morning through tonight, with the best chance for storms to occur
-later this morning into this afternoon, which will bring gusty
-winds. Please continue to monitor the forecast in the coming days
-for the latest information.
+We`re monitoring for the slight potential for thunderstorms through
+tomorrow morning. Please continue to monitor the forecast in the
+coming days for the latest information.
+
+&&
+
+.SKYWARN...
+Skywarn activation is not requested. However weather spotters are
+encouraged to report significant weather conditions.
+
 
 &&
 
 .SGX WATCHES/WARNINGS/ADVISORIES...
-CA...Coastal Flood Advisory until 10 AM PST Saturday for Orange
-     County Coastal Areas-San Diego County Coastal Areas.
-
-     Flood Watch through Saturday morning for Apple and Lucerne
+CA...Flood Watch through Saturday morning for Apple and Lucerne
      Valleys-Coachella Valley-Orange County Coastal Areas-Orange
      County Inland Areas-Riverside County Mountains-San
      Bernardino County Mountains-San Bernardino and Riverside
@@ -535,28 +531,25 @@ CA...Coastal Flood Advisory until 10 AM PST Saturday for Orange
      San Diego County Valleys-San Gorgonio Pass near Banning-
      Santa Ana Mountains and Foothills.
 
-     High Surf Advisory until 4 PM PST Saturday for Orange County
-     Coastal Areas-San Diego County Coastal Areas.
-
      Wind Advisory until 8 PM PST this evening for Orange County
      Coastal Areas-Orange County Inland Areas-San Diego County
      Coastal Areas.
+
+     Coastal Flood Advisory until 10 AM PST Saturday for Orange
+     County Coastal Areas-San Diego County Coastal Areas.
+
+     High Surf Advisory until 4 PM PST Saturday for Orange County
+     Coastal Areas-San Diego County Coastal Areas.
 
      Wind Advisory until 10 PM PST this evening for San Bernardino
      and Riverside County Valleys-The Inland Empire-San Diego
      County Valleys-Santa Ana Mountains and Foothills.
 
-     Wind Advisory until 1 PM PST this afternoon for San Bernardino
-     County Mountains.
-
      Winter Storm Warning until 4 AM PST Saturday for Riverside
      County Mountains-San Bernardino County Mountains.
 
-     Wind Advisory from 4 PM this afternoon to 2 AM PST Sunday for
-     San Diego County Deserts-San Diego County Mountains.
-
-     Wind Advisory until 4 PM PST this afternoon for Apple and
-     Lucerne Valleys.
+     Wind Advisory until 2 AM PST Sunday for San Diego County Deserts-
+     San Diego County Mountains.
 
 PZ...Gale Warning until 1 AM PST Sunday for Coastal Waters from San
      Mateo Point to the Mexican Border and out to 10 nm-Waters
@@ -568,8 +561,8 @@ PZ...Gale Warning until 1 AM PST Sunday for Coastal Waters from San
 
 $$
 
-PUBLIC...Suk
-AVIATION/MARINE/BEACHES...Suk
+PUBLIC...SS
+AVIATION/MARINE/BEACHES...Stewey
 
 
 </pre>
